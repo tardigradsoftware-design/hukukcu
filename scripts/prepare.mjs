@@ -75,6 +75,29 @@ export function prepare(id, kind = "kisa") {
     return { text: w, start: +s.toFixed(3), end: +e.toFixed(3) };
   });
 
+  // 4b) İfadeler (phrase): görsel başına 2-5 kelime, en az ~0.9 sn
+  const phrases = [];
+  let ph = [];
+  words.forEach((w, i) => {
+    ph.push(i);
+    const strong = /[.!?;:]$/.test(w.text);
+    const comma = /,$/.test(w.text);
+    const dur = w.end - words[ph[0]].start;
+    if (strong || (comma && dur > 0.7) || ph.length >= 5 || (ph.length >= 3 && dur > 1.6) || i === words.length - 1) {
+      // çok kısa parçayı (cümle sonu tek kelime) öncekine kat
+      const prev = phrases[phrases.length - 1];
+      if (prev && dur < 0.6 && !/[.!?;:]$/.test(words[prev[prev.length - 1]].text)) prev.push(...ph);
+      else phrases.push(ph);
+      ph = [];
+    }
+  });
+  const outPhrases = phrases.map((idxs, k) => ({
+    first: idxs[0],
+    last: idxs[idxs.length - 1],
+    start: words[idxs[0]].start,
+    end: k < phrases.length - 1 ? words[phrases[k + 1][0]].start : duration,
+  }));
+
   // 5) Vuruşlar (beat): noktalama ile cümlecik bölme
   const beats = [];
   let cur = [];
@@ -158,13 +181,14 @@ export function prepare(id, kind = "kisa") {
     ambience: ambRel,
     words,
     beats: outBeats,
+    phrases: outPhrases,
     ctaWord,
     endScreenId: entry.endScreenId ?? null,
   };
   const outPath = path.join(buildDir, `${id}_${kind}.json`);
   fs.writeFileSync(outPath, JSON.stringify(timeline, null, 1));
   console.log(
-    `${id} ${kind}: ${duration.toFixed(2)} sn, ${words.length} kelime, ${outBeats.length} vuruş, ${silences.length} sessizlik, CTA=${ctaWord}`,
+    `${id} ${kind}: ${duration.toFixed(2)} sn, ${words.length} kelime, ${outBeats.length} vuruş, ${outPhrases.length} ifade, ${silences.length} sessizlik, CTA=${ctaWord}`,
   );
   return timeline;
 }

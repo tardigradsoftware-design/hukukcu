@@ -32,6 +32,7 @@ export type Timeline = {
   ambience: string;
   words: Word[];
   beats: Beat[];
+  phrases: { first: number; last: number; start: number; end: number }[];
   ctaWord: string | null;
   endScreenId: string | null;
 };

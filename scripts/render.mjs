@@ -39,7 +39,7 @@ for (const style of styles) {
   synthAmbience({
     style,
     duration: timeline.duration + 1.5,
-    beats: timeline.beats.map((b) => b.start),
+    beats: (style === "pro" ? timeline.phrases : timeline.beats).map((b) => b.start),
     words: timeline.words.map((w) => w.start),
     ctaStart: timeline.beats.find((b) => b.cta)?.start ?? null,
     out: path.join(root, "public", ambience),

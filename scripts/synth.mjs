@@ -20,7 +20,7 @@ export function synthAmbience({ style = "illustrasyon", duration, beats, words =
   const R = new Float32Array(n);
   const rand = mulberry32(seed * 9973);
 
-  const isIll = style === "illustrasyon" || style === "sohbet" || style === "ekran";
+  const isIll = style === "illustrasyon" || style === "sohbet" || style === "ekran" || style === "pro";
   // --- 1) Ambiyans pad: düşük akor, yavaş LFO, hafif detune ---
   const roots = [110, 98, 116.54, 103.83]; // A2, G2, A#2, G#2
   const root = roots[seed % roots.length];
@@ -139,6 +139,13 @@ export function synthAmbience({ style = "illustrasyon", duration, beats, words =
       R[s0 + i] += v;
     }
   };
+
+  if (style === "pro") {
+    beats.forEach((b, i) => {
+      if (i > 0) addWhoosh(b + 0.05, 0.35, 0.05);
+      addTick(b + 0.08, 0.02);
+    });
+  }
 
   if (style === "illustrasyon") {
     beats.forEach((b, i) => {
