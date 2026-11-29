@@ -39,6 +39,6 @@ export type Timeline = {
 export type VideoProps = {
   id: string;
   kind: "kisa" | "uzun";
-  theme: string;
+  style: string;
   timeline?: Timeline;
 };

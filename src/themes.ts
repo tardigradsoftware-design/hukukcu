@@ -9,6 +9,9 @@ const FONTS: [string, string][] = [
   ["Anton", "400"],
   ["Poppins", "600"],
   ["Poppins", "800"],
+  ["IBMPlexMono", "500"],
+  ["IBMPlexMono", "700"],
+  ["Caveat", "700"],
 ];
 for (const [family, weight] of FONTS) {
   loadFont({ family, weight, url: staticFile(`fonts/${family}-${weight}.ttf`), format: "truetype" });

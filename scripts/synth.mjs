@@ -14,12 +14,13 @@ function mulberry32(a) {
   };
 }
 
-export function synthAmbience({ duration, beats, ctaStart, out, seed = 1 }) {
+export function synthAmbience({ style = "illustrasyon", duration, beats, words = [], ctaStart, out, seed = 1 }) {
   const n = Math.ceil(duration * SR);
   const L = new Float32Array(n);
   const R = new Float32Array(n);
   const rand = mulberry32(seed * 9973);
 
+  const isIll = style === "illustrasyon";
   // --- 1) Ambiyans pad: düşük akor, yavaş LFO, hafif detune ---
   const roots = [110, 98, 116.54, 103.83]; // A2, G2, A#2, G#2
   const root = roots[seed % roots.length];
@@ -37,7 +38,7 @@ export function synthAmbience({ duration, beats, ctaStart, out, seed = 1 }) {
       });
     }
   }
-  for (let i = 0; i < n; i++) {
+  for (let i = 0; isIll && i < n; i++) {
     const t = i / SR;
     const fade = Math.min(1, t / 1.5) * Math.min(1, (duration - t) / 1.2);
     let l = 0;
@@ -112,14 +113,100 @@ export function synthAmbience({ duration, beats, ctaStart, out, seed = 1 }) {
     }
   };
 
-  beats.forEach((b, i) => {
-    if (i > 0) addWhoosh(b);
-    addThump(b + 0.02, i === 0 ? 0.16 : 0.1);
-    addTick(b + 0.05);
-  });
+  const addNoiseBurst = (at, len, gain, hp = 0.6) => {
+    const s0 = Math.floor(at * SR);
+    const m = Math.floor(len * SR);
+    let prev = 0;
+    for (let i = 0; i < m && s0 + i < n; i++) {
+      if (s0 + i < 0) continue;
+      const w = rand() * 2 - 1;
+      const v = (w - prev * hp) * gain * Math.exp((-i / m) * 5);
+      prev = w;
+      L[s0 + i] += v;
+      R[s0 + i] += v * 0.9;
+    }
+  };
+  const addRiser = (end, len, gain) => {
+    const s0 = Math.floor((end - len) * SR);
+    let lp = 0;
+    for (let i = 0; i < len * SR && s0 + i < n; i++) {
+      if (s0 + i < 0) continue;
+      const x = i / (len * SR);
+      lp += (0.005 + 0.3 * x * x) * (rand() * 2 - 1 - lp);
+      const tone = Math.sin(2 * Math.PI * (200 + 900 * x * x) * (i / SR)) * 0.3;
+      const v = (lp * 3 + tone) * gain * x * x;
+      L[s0 + i] += v;
+      R[s0 + i] += v;
+    }
+  };
+
+  if (style === "illustrasyon") {
+    beats.forEach((b, i) => {
+      if (i > 0) addWhoosh(b);
+      addThump(b + 0.02, i === 0 ? 0.16 : 0.1);
+      addTick(b + 0.05);
+    });
+  }
+
+  if (style === "kinetik") {
+    // alçak gerilim uğultusu (müzik değil): titreşen sub + gürültü
+    for (let i = 0; i < n; i++) {
+      const t = i / SR;
+      const fade = Math.min(1, t / 0.5) * Math.min(1, Math.max(0, duration - t) / 1);
+      const v = Math.sin(2 * Math.PI * 46 * t) * 0.05 * (0.6 + 0.4 * Math.sin(2 * Math.PI * 0.5 * t));
+      L[i] += v * fade;
+      R[i] += v * fade;
+    }
+    // her 2 kelimede bir sert darbe, her vuruşta glitch + whoosh
+    words.forEach((w, i) => {
+      if (i % 2 === 0) addThump(w, 0.16);
+      addNoiseBurst(w, 0.03, 0.05, 0.95);
+    });
+    beats.forEach((b, i) => {
+      if (i > 0) addWhoosh(b, 0.25, 0.12);
+      addNoiseBurst(b, 0.12, 0.09, 0.9);
+    });
+    if (ctaStart != null) addRiser(ctaStart, 1.2, 0.08);
+  }
+
+  if (style === "belge") {
+    // oda tonu: kahverengi gürültü
+    let br = 0;
+    for (let i = 0; i < n; i++) {
+      br = (br + 0.02 * (rand() * 2 - 1)) * 0.998;
+      L[i] += br * 0.25;
+      R[i] += br * 0.22;
+    }
+    // daktilo tuşları: kelime içinde harf sayısı kadar tık
+    words.forEach((w, i) => {
+      const next = words[i + 1] ?? w + 0.4;
+      const span = Math.min(0.5, Math.max(0.1, next - w));
+      const k = 2 + Math.floor(rand() * 3);
+      for (let j = 0; j < k; j++) {
+        const at = w + (span * j) / k + rand() * 0.02;
+        addNoiseBurst(at, 0.018, 0.12 + rand() * 0.05, 0.98);
+        addThump(at, 0.025);
+      }
+    });
+    // paragraf başı: zil + kâğıt hışırtısı; sonra mühür darbesi
+    beats.forEach((b, i) => {
+      if (i > 0) {
+        const s0 = Math.floor(b * SR);
+        for (let j = 0; j < 0.8 * SR && s0 + j < n; j++) {
+          const t = j / SR;
+          const v = (Math.sin(2 * Math.PI * 2093 * t) + 0.5 * Math.sin(2 * Math.PI * 4186 * t)) * Math.exp(-t * 6) * 0.03;
+          L[s0 + j] += v;
+          R[s0 + j] += v;
+        }
+        addWhoosh(b + 0.1, 0.35, 0.06);
+      }
+      addThump(b + 0.75, 0.2);
+      addNoiseBurst(b + 0.75, 0.06, 0.08, 0.3);
+    });
+  }
 
   // --- 3) CTA parıltısı: yükselen arpej ---
-  if (ctaStart != null) {
+  if (ctaStart != null && style !== "kinetik") {
     const notes = [1, 1.25, 1.5, 2, 2.5, 3];
     notes.forEach((r, k) => {
       const s0 = Math.floor((ctaStart + 0.1 + k * 0.09) * SR);

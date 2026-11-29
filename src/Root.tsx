@@ -26,7 +26,7 @@ export const Root: React.FC = () => (
       height={1920}
       fps={FPS}
       durationInFrames={300}
-      defaultProps={{ id: "VID_001", kind: "kisa", theme: "net" } as VideoProps}
+      defaultProps={{ id: "VID_001", kind: "kisa", style: "illustrasyon" } as VideoProps}
       calculateMetadata={calc}
     />
   </>
