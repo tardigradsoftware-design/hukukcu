@@ -1,0 +1,602 @@
+{
+ "VID_001": {
+  "text": "e-Devlet'te adına birikmiş ama haberin bile olmadığı, devletin sana ödemeyi beklediği bir para olabilir. Sağlık iadeleri, eski sigorta alacakları veya unutulan otomatik emeklilik kesintileri zamanında çekilmezse zamanaşımına uğrayıp devlete geçiyor. Yorumlara PARA yaz, e-Devlet'ten unutulan paralarını saniyeler içinde sorgulama ve hesabına çekme rehberini hemen göndereyim."
+ },
+ "VID_002": {
+  "text": "Kimlik bilgilerin sızdıysa, haberin bile olmadan adına şirket açılıp milyonlarca lira vergi ve icra borcuna sokulabilirsin. Çoğu kişi bunu kapısına haciz kağıdı gelince öğreniyor. Ama e-Devlet'te tek bir kilidi açtığında senin onayın olmadan kimse adına şirket kuramıyor. Yorumlara KORUMA yaz, bu güvenlik kilidini nasıl açacağını adım adım hemen göndereyim."
+ },
+ "VID_003": {
+  "text": "Bankadan kredi çekerken kesilen o binlerce liralık hayat sigortası aslında yasal olarak zorunlu değil. Banka sana mecburi gibi gösterse de krediyi aldıktan sonra şubeye bile gitmeden poliçeyi iptal edip paranı kuruşu kuruşuna geri alabilirsin. Yorumlara SİGORTA yaz, kredi hayat sigortası parasını geri alma rehberini hemen göndereyim."
+ },
+ "VID_004": {
+  "text": "Özel hastanenin acil servisine gittiğinde senden muayene, tahlil veya serum ücreti aldılarsa bu yasal olarak tamamen yasak. SGK anlaşması olsun ya da olmasın, acil hallerde hiçbir özel hastane vatandaştan tek kuruş ilave ücret isteyemez. Yorumlara ACİL yaz, hastane faturanı nasıl geri alacağını gösteren adım adım rehberi hemen göndereyim."
+ },
+ "VID_005": {
+  "text": "İnternet aboneliğini kapatırken istenen o yüksek cayma bedelini hemen ödeme. Operatörler bunu mecburi gibi gösterir ama kanunen tek kuruş ödemeden çıkabileceğin net durumlar var. Çoğu kişi bu detayı bilmediği için hakkından vazgeçiyor. Yorumlara İPTAL yaz, cezasız çıkış için yapman gerekenleri adım adım rehber olarak hemen göndereyim."
+ },
+ "VID_006": {
+  "text": "Kredi kartı ekstrende her yıl kesilen o yüksek kart aidatını bankaya bırakmak zorunda değilsin. Bankalar seni küçük puanlarla geçiştirmeye çalışır ama e-Devlet'ten tek bir ücretsiz başvuruyla paranı nakit olarak geri alma hakkın var. Yorumlara AİDAT yaz, kart aidatını kuruşu kuruşuna geri alma rehberini hemen göndereyim."
+ },
+ "VID_007": {
+  "text": "İstifa eden işçi asla kıdem tazminatı alamaz sanıyorsan bu en pahalı yanlış bilgidir. Maaşın geç yatıyorsa, sigortan eksik gösteriliyorsa veya fazla mesain ödenmiyorsa kendi isteğinle ayrılıp tüm kıdem tazminatını alabilirsin. Yorumlara TAZMİNAT yaz, haklı fesihle tazminat alma rehberini hemen göndereyim."
+ },
+ "VID_008": {
+  "text": "Bozulan telefonuna, bilgisayarına veya beyaz eşyana yetkili servis 'kullanıcı hatası' deyip senden yüksek tamir parası istiyorsa sakın ödeme. Kanuna göre ilk 6 ayda bozulan üründe hatayı senin yaptığını satıcı kanıtlamak zorunda. Yorumlara SERVİS yaz, ücretsiz sıfır cihaz veya para iadesi alma rehberini hemen göndereyim."
+ },
+ "VID_009": {
+  "text": "Ev sahibin 'çevrede kiralar çok arttı' diyerek senden yasal oranın üstünde zam istiyorsa bunu ödemek zorunda değilsin. Kanundaki kesin tavan 12 aylık TÜFE ortalamasıdır; 5 yıl dolmadan ev sahibi bu sınırın üstüne tek kuruş çıkamaz. Yorumlara KİRA yaz, yasal kira zammı hesaplama ve güvenli ödeme rehberini hemen göndereyim."
+ },
+ "VID_010": {
+  "text": "Adına kayıtlı tapulu bir evin veya arsan varsa, sahte vekaletle habersiz satış dolandırıcılığına karşı bir dakikada kilit vurabilirsin. Web Tapu’daki bu tek ayarı açtığında senin SMS onayın olmadan kimse mülküne dokunamıyor. Yorumlara TAPU yaz, tapu güvenlik kilidini açma rehberini hemen göndereyim."
+ },
+ "VID_011": {
+  "text": "Günde on kez tanımadığın numaralardan reklam araması ve izinsiz kampanya mesajı geliyorsa bunu tek ekrandan kökünden kesebilirsin. Üstelik engellediğin halde hala mesaj atan firmalara Ticaret Bakanlığı'ndan ağır para cezası kestirme hakkın var. Yorumlara SMS yaz, reklam aramalarını tamamen kapatma rehberini hemen göndereyim."
+ },
+ "VID_012": {
+  "text": "Markette raftaki fiyatla kasada çıkan fiyat farklıysa, kasiyerin 'etiket değişmemiş' bahanesini sakın kabul etme. Tüketici Kanunu çok net: Arada fark varsa kasa sana düşük olan etiket fiyatından satmak zorunda. Yorumlara ETİKET yaz, kasada reddedilirsen saniyeler içinde nasıl şikayet edeceğini hemen göndereyim."
+ },
+ "VID_013": {
+  "text": "İnternetten aldığın ürünü 'paketi açıldı' diye iade almıyorlarsa satıcı açıkça kanunu çiğniyor. 6502 sayılı kanuna göre 14 gün içinde hiçbir gerekçe göstermeden cayma hakkın var; ürünü incelemek için kutuyu açmak bu hakkı bitirmez. Yorumlara İADE yaz, satıcıyı mecbur bırakacak başvuru rehberini hemen göndereyim."
+ },
+ "VID_014": {
+  "text": "Kredi kartından haberin olmadan internet alışverişi çekildiyse paranı kurtarmak için ilk saatler hayati önem taşır. Çoğu kişi gitti artık diye bekliyor ama bankaya vereceğin tek bir ters ibraz dilekçesiyle paranı geri alabilirsin. Yorumlara TERSİBRAZ yaz, izinsiz kart çekimini geri alma rehberini hemen göndereyim."
+ },
+ "VID_015": {
+  "text": "Yapay zeka ile sadece 3 saniyelik ses kaydından annenin veya çocuğunun sesini birebir kopyalayıp acil para isteyen yeni nesil dolandırıcılar yayıldı. Panik anında tuzağa düşmemek için ailende kurman gereken 10 saniyelik tek bir güvenlik protokolü var. Yorumlara SES yaz, yapay zeka dolandırıcılığına karşı aile koruma rehberini hemen göndereyim."
+ },
+ "VID_016": {
+  "text": "Haberin olmadan hakkında açılmış bir dava, kesinleşmiş bir icra veya ödenmemiş bir ceza olup olmadığını en son ne zaman kontrol ettin? Tebligat eski adresine gidip muhtara bırakıldığında süre işler ve hesabına aniden bloke gelir. Yorumlara KONTROL yaz, ayda bir yapman gereken 3 gizli borç sorgusunu hemen göndereyim."
+ },
+ "VID_017": {
+  "text": "Ücretsiz deneme diye girdiğin uygulama, haberin olmadan her ay kartından otomatik para mı çekiyor? Çoğu kişi abonelik ayarını bulamadığı için aylarca boşuna ödüyor, üstelik yeni çekilen son ödemeyi geri istemek mümkün. Yorumlara ABONELİK yaz, tüm gizli abonelikleri kapatma ve iade rehberini hemen göndereyim."
+ },
+ "VID_018": {
+  "text": "Adına kayıtlı olup haberin bile olmayan bir telefon hattı, bir dolandırıcılık dosyasında başını ciddi derde sokabilir. e-Devlet'ten adına açık tüm hatları saniyeler içinde görüp tanımadıklarını tek hamlede kapattırabilirsin. Yorumlara HAT yaz, gizli telefon hattı sorgulama ve kapatma rehberini hemen göndereyim."
+ },
+ "VID_019": {
+  "text": "Yolda uyarı levhası olmadan kurulan radardan veya hatalı plaka okumasından gelen trafik cezasını hemen ödeme. Tebligattan itibaren 15 gün içinde UYAP'tan adliyeye bile gitmeden tek dilekçeyle haksız cezayı iptal ettirebilirsin. Yorumlara CEZA yaz, UYAP üzerinden trafik cezasına itiraz rehberini hemen göndereyim."
+ },
+ "VID_020": {
+  "text": "Uçağın 3 saatten fazla rötar yaptıysa veya iptal edildiyse, havayolunun verdiği bir sandviçle yetinmek zorunda değilsin. Sivil Havacılık Yönetmeliği'ne göre mesafeye göre 100 Euro'dan 600 Euro'ya kadar nakit tazminat alma hakkın var. Yorumlara UÇUŞ yaz, rötar ve iptal tazminatı başvuru rehberini hemen göndereyim."
+ },
+ "VID_021": {
+  "text": "Ev sahibi 'oğlum gelecek' veya 'kendim oturacağım' diyerek seni çıkardıktan sonra evi başkasına daha pahalıya kiraya verirse ne olur? Kanun buna 3 yıl kiralama yasağı koyuyor; ihlal ederse sana son yıllık kiran kadar nakit tazminat ödemek zorunda. Yorumlara İHTİYAÇ yaz, sahte ihtiyaç tahliyesinde tazminat alma rehberini hemen göndereyim."
+ },
+ "VID_022": {
+  "text": "Evi tutarken boş tarihli bir tahliye taahhütnamesi imzaladıysan, ev sahibin bunu kullanıp seni çıkarabilir mi? Çoğu kiracı bilmez ama kira sözleşmesiyle aynı gün veya aile konutunda eş rızası olmadan alınan taahhütnameleri iptal ettirme yolları var. Yorumlara TAHLİYE yaz, itiraz rehberini hemen göndereyim."
+ },
+ "VID_023": {
+  "text": "Patronun maaşının bir kısmını bankaya, kalanını elden veriyorsa sadece bugünün değil emekliliğin ve tazminatın da eriyor. SGK'ya gerçek maaşını ispat edip hem primlerini düzelttirebilir hem de tazminatını gerçek ücretinden alabilirsin. Yorumlara SGK yaz, elden maaşı ispatlama rehberini hemen göndereyim."
+ },
+ "VID_024": {
+  "text": "Trafik kazası yaptın ve haklısın; sigorta arabanı tamir ettirdi ama aracın artık hasar kayıtlı olduğu için değeri ciddi düştü. Çoğu sürücü bilmiyor ama tamir masrafının dışında araç değer kaybı parasını da karşı sigortadan nakit alabilirsin. Yorumlara DEĞER yaz, araç değer kaybı alma rehberini hemen göndereyim."
+ },
+ "VID_025": {
+  "text": "Elektrik gidip geldiğinde kombin, televizyonun veya buzdolabın yandıysa tamir parasını cebinden ödemek zorunda değilsin. Voltaj dalgalanmasından doğan cihaz hasarını elektrik dağıtım şirketi kuruşu kuruşuna ödemek zorunda. Yorumlara ELEKTRİK yaz, zararını geri alma rehberini hemen göndereyim."
+ },
+ "VID_026": {
+  "text": "Adına icra ödeme emri geldiyse ve bu borç sana ait değilse veya zaten ödediysen sadece 7 günün var. Bu 7 günü geçirirsen borçlu olmasan bile hesaplarına haciz gelir; ama tek dilekçeyle icrayı anında durdurabilirsin. Yorumlara İCRA yaz, haksız icra takibini durdurma rehberini hemen göndereyim."
+ },
+ "VID_027": {
+  "text": "Borç yüzünden maaşına veya emekli aylığına haciz konulmak isteniyorsa, bankalar ve icra her kuruşuna dokunamaz. Kanun çok net: Maaşının en fazla dörtte biri kesilebilir, emekli maaşına ise senin yazılı rızan olmadan tek kuruş haciz konulamaz. Yorumlara HACİZ yaz, yasa dışı blokeyi kaldırma rehberini hemen göndereyim."
+ },
+ "VID_028": {
+  "text": "Yanlış IBAN'a EFT veya FAST ile para gönderdiysen ve karşı taraf parayı geri vermiyorsa, bunun kanunda çok ağır bir karşılığı var. Banka parayı çekemese bile hem sebepsiz zenginleşme hem de savcılık şikayetiyle paranı faiziyle geri alabilirsin. Yorumlara FAST yaz, yanlış giden parayı geri alma rehberini hemen göndereyim."
+ },
+ "VID_029": {
+  "text": "Sahte bir siteye, yatırım tuzağına veya telefon dolandırıcısına para gönderdiysen, ilk 24 saatte yaptığın hamle paranı kurtarabilir. Sadece polisi arayıp beklemek yetmez; bankaya ve savcılığa aynı anda vereceğin bloke talebiyle paranın çekilmesini durdurabilirsin. Yorumlara DOLANDIRICI yaz, acil eylem rehberini hemen göndereyim."
+ },
+ "VID_030": {
+  "text": "Haftada 45 saatten fazla çalışıp tek kuruş fazla mesai ücreti almıyorsan, her ay ciddi bir alacağın içeride birikiyor. Sözleşmende 'mesai maaşa dahildir' yazsa bile kanunen yıllık 270 saati aşan her dakika sana zamlı ödenmek zorunda. Yorumlara MESAİ yaz, geriye dönük 5 yıllık mesai alacağını alma rehberini hemen göndereyim."
+ },
+ "VID_031": {
+  "text": "İşten çıkarıldın ama işveren SGK çıkış kodunu 'istifa' veya 'ahlak dışı davranış' girdiyse hem tazminatın hem işsizlik maaşın yanar. Çıkış kodunu e-Devlet'ten kontrol edip yanlış girildiyse düzelttirme hakkın var. Yorumlara KOD yaz, çıkış kodunu sorgulama ve itiraz rehberini hemen göndereyim."
+ },
+ "VID_032": {
+  "text": "İşten ayrılırken önüne koydukları 'tüm haklarımı aldım' kağıdını, yani ibranameyi sakın okumadan imzalama. Baskıyla imzaladıysan da her şey bitmedi; kanunen geçersiz sayılan çok kritik bir 1 ay kuralı var. Yorumlara İBRA yaz, geçersiz ibranameyi bozma rehberini hemen göndereyim."
+ },
+ "VID_033": {
+  "text": "Evden çıkarken ev sahibin 'duvarlar kirlenmiş, boya parasını depozitodan keserim' diyorsa bu her zaman yasal değil. Normal kullanımdan doğan eskime kiracıya ait değildir; üstelik depoziton güncel kira üzerinden iade edilmek zorunda. Yorumlara DEPOZİTO yaz, depozitonu eksiksiz geri alma rehberini hemen göndereyim."
+ },
+ "VID_034": {
+  "text": "Oturduğun sitede aidatlar kirayla yarışır hale geldiyse yönetim bunu kafasına göre belirleyemez. Kat Mülkiyeti Kanunu'na göre hem işletme projesine itiraz etme hem de binanın demirbaş giderlerini ev sahibine yansıtma hakkın var. Yorumlara AİDAT yaz, fahiş aidata itiraz rehberini hemen göndereyim."
+ },
+ "VID_035": {
+  "text": "Borcun yüzünden varlık yönetim şirketi veya hukuk bürosu anneni, eşini ya da işyerini arayıp seni tehdit ediyorsa bu açık bir suçtur. Borç kişiseldir; üçüncü kişilere borcunu açıklamaları hem KVKK ihlali hem ceza gerektirir. Yorumlara TACİZ yaz, tahsilat tacizini durdurma rehberini hemen göndereyim."
+ },
+ "VID_036": {
+  "text": "Emekliysen, ev hanımıysan veya işsizsen ve sadece tek bir evin varsa, her yıl belediyeye emlak vergisi ödüyorsan paranı boşuna veriyorsun. 200 metrekareden küçük tek konutu olanlar emlak vergisinden tamamen muaf; son 5 yılda ödediklerini bile geri alabilirsin. Yorumlara EMLAK yaz, 5 yıllık iade rehberini hemen göndereyim."
+ },
+ "VID_037": {
+  "text": "İkinci el araç aldın, eksper temiz dedi ama sonradan şanzıman veya motor arızalı çıktıysa tüm masraf sende kalmaz. Gizli ayıp durumunda hem satıcıya hem hatalı rapor veren ekspertize karşı çok güçlü yasal hakların var. Yorumlara ARAÇ yaz, arıza masrafını veya araç bedelini geri alma rehberini hemen göndereyim."
+ },
+ "VID_038": {
+  "text": "Kargo kutusu hasarlı veya eksik geldiğinde kurye 'tutanak tutamam' deyip gidiyorsa mağduriyetin elinde kalabilir. Ama kurye tutanak tutmasa bile yasal olarak kendini koruyacağın ve paranı satıcıdan eksiksiz alacağın çok net bir yöntem var. Yorumlara KARGO yaz, hasarlı ürün iade rehberini hemen göndereyim."
+ },
+ "VID_039": {
+  "text": "İndirimden aldığın siparişi satıcı 'stok bitti' veya 'fiyat hatalı' diyerek tek taraflı iptal edip ertesi gün daha pahalıya satışa koyduysa buna sessiz kalma. Satın alma onaylandığı an sözleşme kurulmuş sayılır; satıcı keyfine göre iptal edemez. Yorumlara SİPARİŞ yaz, ürünü aynı fiyattan alma rehberini hemen göndereyim."
+ },
+ "VID_040": {
+  "text": "İşten çıkarıldın ama işsizlik maaşına kaç gün içinde başvurmazsan hakkının yandığını biliyor musun? Çoğu kişi son günü kaçırdığı için aylarca alabileceği paradan oluyor; üstelik başvuru e-Devlet'ten iki dakika sürüyor. Yorumlara İŞSİZLİK yaz, şartları ve başvuru rehberini hemen göndereyim."
+ },
+ "VID_041": {
+  "text": "Patronun 'bu yıl yıllık izin kullanmadın, hakkın yandı' diyorsa bu tamamen yalan. İş Kanunu'na göre kullanılmayan yıllık izinler asla yanmaz, sonraki yıla devreder ve işten nasıl ayrılırsan ayrıl son maaşın üzerinden nakit ödenir. Yorumlara İZİN yaz, yıllık izin hakları rehberini hemen göndereyim."
+ },
+ "VID_042": {
+  "text": "Spor salonu, yabancı dil kursu veya güzellik merkezini bırakmak istediğinde 'sözleşme imzaladın, paranı yakarız' diyorlarsa buna inanma. Kullanmadığın ayların parasını kesintisiz geri alma hakkın kanunla güvence altında. Yorumlara KURS yaz, içeride kalan paranı geri alma rehberini hemen göndereyim."
+ },
+ "VID_043": {
+  "text": "Sosyal medya hesabın çalındı ve senin adına arkadaşlarından para isteniyorsa sadece hesabı şikayet etmek yetmez. Hem kendini dolandırıcılık suçlamasından kurtarmak hem de hesabını geri almak için yapman gereken 3 resmi hamle var. Yorumlara HESAP yaz, çalınan hesap acil rehberini hemen göndereyim."
+ },
+ "VID_044": {
+  "text": "Özel hastaneye muayene veya ameliyat için gittiğinde hastanenin senden istediği fark ücretinin yasal bir üst sınırı olduğunu biliyor musun? SGK anlaşmalı hastaneler tavanın üstünde tek kuruş alamaz; fazlalığı e-Nabız'dan yakalayıp geri alabilirsin. Yorumlara FARK yaz, hastane fark ücreti iade rehberini hemen göndereyim."
+ },
+ "VID_045": {
+  "text": "İşyerinde seni tazminatsız istifaya zorlamak için sürekli baskı, dışlama veya anlamsız görevler veriliyorsa bu mobbingdir. Sessizce istifa edip haklarını yakmak yerine doğru kanıtları toplayarak kıdem ve manevi tazminatını alıp çıkabilirsin. Yorumlara MOBBİNG yaz, delil toplama rehberini hemen göndereyim."
+ },
+ "VID_046": {
+  "text": "Oturduğun ev satıldığında yeni ev sahibi seni 'hemen çık' diyerek kapının önüne koyamaz. Kanun kiracıya çok net bir zaman kalkanı veriyor: İhtarname gönderse bile en az 6 ay oturma ve usul hatasında tahliyeyi iptal ettirme hakkın var. Yorumlara SATIŞ yaz, ev satıldığında kiracı haklarını hemen göndereyim."
+ },
+ "VID_047": {
+  "text": "İşten ayrıldığın veya mezun olduğun için haberin olmadan her ay adına Genel Sağlık Sigortası borcu birikiyor olabilir. Çoğu kişi hastaneye gidince fark ediyor ama tek bir gelir testiyle bu borcu tamamen sildirip ücretsiz sağlık hakkı alabilirsin. Yorumlara GSS yaz, GSS borcu silme rehberini hemen göndereyim."
+ },
+ "VID_048": {
+  "text": "Otoparkta, valede veya oto yıkamada aracına hasar verildiğinde duvardaki 'hasardan sorumlu değiliz' yazısını gösteriyorlarsa buna sakın inanma. Borçlar Kanunu'na göre o tek taraflı tabela hukuken sıfır hükmündedir; işletme tüm hasarını ödemek zorunda. Yorumlara VALE yaz, hasar tazminatı rehberini hemen göndereyim."
+ },
+ "VID_049": {
+  "text": "Köprüden veya otoyoldan HGS bakiyen yokken geçtiysen 4 katı kaçak geçiş cezasını ödemek zorunda değilsin. Geçişten itibaren 15 gün içinde bakiye yüklersen ceza otomatik sıfırlanır; hatalı okuma varsa da online sildirebilirsin. Yorumlara HGS yaz, HGS ceza iptal rehberini hemen göndereyim."
+ },
+ "VID_050": {
+  "text": "Bir kavga, tehdit veya hakaret anında gizlice ses ya da video kaydı almak seni haklıyken hapis cezasıyla karşı karşıya bırakabilir. Ama Yargıtay'ın çok net bir istisnası var: Hangi durumda gizli kayıt yasal delil sayılır mutlaka bilmelisin. Yorumlara KAYIT yaz, ses kaydı yasal sınırlar rehberini hemen göndereyim."
+ },
+ "VID_051": {
+  "text": "Yolda yürürken polis veya bekçi seni durdurup kimlik sorduğunda ve telefonunu ya da çantanı aramak istediğinde yasal sınırın ne olduğunu biliyor musun? Kimlik göstermek zorunludur ama hakim kararı olmadan kimse telefonunun içine bakamaz. Yorumlara ARAMA yaz, temel vatandaşlık hakları rehberini hemen göndereyim."
+ },
+ "VID_052": {
+  "text": "WhatsApp'ta yapılan bir hakaret, borç itirafı veya iş anlaşmasını mahkemede delil olarak sunmak istiyorsan sadece kırpılmış ekran görüntüsü alman yetmeyebilir. Karşı taraf sahte dediğinde delilinin çürümemesi için yapman gereken 4 kritik hamle var. Yorumlara DELİL yaz, geçerli WhatsApp delil rehberini hemen göndereyim."
+ },
+ "VID_053": {
+  "text": "Otele, kargo firmasına veya mağazaya gittiğinde senden kimlik fotokopisi istiyorlarsa bunu önlem almadan sakın verme. Üzerine tek cümle yazmadan verdiğin o kağıtla adına hat veya sahte sözleşme açılabiliyor; üstelik otellerin fotokopi alması tamamen yasak. Yorumlara KİMLİK yaz, güvenlik rehberini hemen göndereyim."
+ },
+ "VID_054": {
+  "text": "Çektiğin krediyi vadesinden önce topluca kapatmak istiyorsan kalan taksitlerin tamamını ödemek zorunda değilsin. Kanuna göre erken kapama yaptığında banka henüz işlememiş tüm faiz ve vergileri anında silmek zorunda. Yorumlara ERKEN yaz, erken kapama indirimi ve sigorta iadesi rehberini hemen göndereyim."
+ },
+ "VID_055": {
+  "text": "Borcunu ödediğin halde hala kredi çekemiyor veya Findeks notunun neden yükselmediğini anlamıyorsan sistemde kapatılmamış eski bir kayıt kalmış olabilir. e-Devlet Risk Merkezi ücretsiz raporuyla hatayı yakalayıp anında düzelttirebilirsin. Yorumlara NOT yaz, kredi notu hata düzeltme rehberini hemen göndereyim."
+ },
+ "VID_056": {
+  "text": "İnternette, sosyal medyada veya yorumlarda sana ağır hakaret, tehdit ya da şantaj yapılıyorsa 'sahte hesap, bulunmaz' diye vazgeçme. Silinmeden önce alacağın tek bir e-Tespit kaydıyla hem içeriği kaldırtabilir hem tazminat davası açabilirsin. Yorumlara HAKARET yaz, delil toplama rehberini hemen göndereyim."
+ },
+ "VID_057": {
+  "text": "Oturduğun evde kombi bozuldu veya su borusu patladı; ev sahibin 'sen oturuyorsun, tamiri sen öde' diyorsa sakın hemen cebinden karşılama. Evin demirbaş arızaları ev sahibine aittir; yaptırmazsa sen yaptırıp faturasını kiradan düşebilirsin. Yorumlara TAMİRAT yaz, kiradan düşme rehberini hemen göndereyim."
+ },
+ "VID_058": {
+  "text": "Adına kayıtlı olup unuttuğun eski bir elektrik, su veya doğalgaz aboneliğinde yıllar önce yatırdığın güvence bedeli hala bekliyor olabilir. Üstelik bu depozito yatırdığın eski rakamdan değil, güncel enflasyon oranında artırılarak ödenmek zorunda. Yorumlara GÜVENCE yaz, iade alma rehberini hemen göndereyim."
+ },
+ "VID_059": {
+  "text": "Resmi tatillerde veya dini bayramlarda çalışıyorsan normal gün gibi tek yevmiye alman kesinlikle yasaktır. Çalıştığın her resmi tatil günü için sana ekstra bir tam günlük ücret daha ödenmek zorunda; başka gün izin vererek geçiştirilemez. Yorumlara BAYRAM yaz, resmi tatil ücreti alma rehberini hemen göndereyim."
+ },
+ "VID_060": {
+  "text": "Yeni bebeği olan her aileye gelir şartı aranmadan devlet tarafından nakit doğum yardımı ve süt parası ödeniyor. Çoğu aile unuttuğu için çekmiyor ama e-Devlet'ten iki dakikada başvurup doğrudan hesabına alabilirsin. Yorumlara BEBEK yaz, doğum yardımı ve emzirme ödeneği rehberini hemen göndereyim."
+ },
+ "VID_061": {
+  "text": "Yeni anne veya baba olduysan işyerinin sana vermek zorunda olduğu ücretli izinleri ve günlük süt iznini tam biliyor musun? Üstelik işveren süt iznini kullandırmazsa o saatlerin ücretini sana zamlı mesai gibi ödemek zorunda. Yorumlara DOĞUM yaz, annelik, babalık ve süt izni rehberini hemen göndereyim."
+ },
+ "VID_062": {
+  "text": "Çocuğunu özel okuldan, kreşten veya dershaneden kayıt sildirmek istediğinde 'tüm yılın parasını ödeyeceksin' diyorlarsa bu tamamen yanlış. Milli Eğitim Yönetmeliği çok net: Okul başlamadan yüzde 10 kesintiyle çıkabilir, başladıktan sonra sadece okunan günleri ödersin. Yorumlara OKUL yaz, ücret iade rehberini hemen göndereyim."
+ },
+ "VID_063": {
+  "text": "Çocuğun devlet okuluna gidiyorsa ve okul yönetimi senden 'zorunlu kayıt parası' veya 'bağış yapmazsan kayıt almam' diyorsa bu kesinlikle yasaktır. Adresine kayıtlı okulda kayıt tamamen ücretsizdir; zorla para isteyen yönetimi tek bildirimle durdurabilirsin. Yorumlara KAYIT yaz, şikayet rehberini hemen göndereyim."
+ },
+ "VID_064": {
+  "text": "Elektrik ve doğalgaz faturaların bütçeni zorluyorsa, devletin ihtiyaç sahibi hanelere her ay düzenli fatura desteği verdiğini biliyor musun? Kaymakamlığa gitmeden sadece e-Devlet'teki tek form üzerinden hane bazlı enerji desteğine başvurabilirsin. Yorumlara FATURA yaz, başvuru rehberini hemen göndereyim."
+ },
+ "VID_065": {
+  "text": "Tamamlayıcı veya özel sağlık sigortan 'bu hastalık poliçeden önce varmış' diyerek ameliyat veya tedavi masrafını reddettiyse hemen pes etme. Elinde eski bir tıbbi tanı yoksa sigorta şirketi varsayımla ödeme reddi veremez. Yorumlara POLİÇE yaz, sağlık sigortası reddine itiraz rehberini hemen göndereyim."
+ },
+ "VID_066": {
+  "text": "Evde veya işyerinde borç yüzünden icra memuru kapıya geldiğinde hangi eşyaları götürüp hangilerine asla dokunamayacağını biliyor musun? Kanun ev eşyasının haczini büyük ölçüde yasakladı; buzdolabı, çamaşır makinesi veya tek bilgisayarın kesinlikle haczedilemez. Yorumlara EŞYA yaz, koruma rehberini hemen göndereyim."
+ },
+ "VID_067": {
+  "text": "Üst komşun gece yarısı sürekli gürültü yapıyor, balkondan çöp atıyor veya ortak alanı işgal ediyorsa katlanmak zorunda değilsin. Zabıta, polis tutanağı ve Kat Mülkiyeti Kanunu'ndaki yaptırımlarla bu rahatsızlığı hukuken durdurabilirsin. Yorumlara KOMŞU yaz, yasal şikayet rehberini hemen göndereyim."
+ },
+ "VID_068": {
+  "text": "Araç kiralarken 'güvence için' diye önüne koydukları boş seneti sakın imzalama; ufak bir çizik için servet ödeyebilirsin. Aracı teslim alırken ve bırakırken yapacağın 60 saniyelik tek bir işlemle tüm depozito ve sahte hasar tuzaklarını bozabilirsin. Yorumlara KİRALA yaz, koruma rehberini hemen göndereyim."
+ },
+ "VID_069": {
+  "text": "Taşındığın halde eski adresinde kayıtlı görünüyorsan, senin yerine muhtara bırakılan tek bir tebligat yüzünden dava kaybedebilirsin. Nüfus müdürlüğüne gitmeden e-Devlet'ten 1 dakikada hem adresini güncelleyebilir hem de evinde başkası kayıtlı mı görebilirsin. Yorumlara ADRES yaz, rehberi hemen göndereyim."
+ },
+ "VID_070": {
+  "text": "Tatil için ayırttığın otel fotoğraflardaki gibi çıkmadıysa veya rezervasyonu iptal edince paranı vermiyorlarsa susma. Paket Tur Yönetmeliği'ne göre tatile 30 gün kala kesintisiz iptal, ayıplı otelde ise para iadesi hakkın var. Yorumlara TATİL yaz, paranı geri alma adımlarını hemen göndereyim."
+ },
+ "VID_071": {
+  "text": "Önüne gelen bir kira, hizmet veya iş sözleşmesini sadece son sayfasını imzalayıp geçiyorsan tek bir cümleyle tüm haklarını devrediyor olabilirsin. Kalemi kağıda değdirmeden önce her sözleşmede kontrol etmen gereken 5 gizli tuzak madde var. Yorumlara SÖZLEŞME yaz, kontrol listesini hemen göndereyim."
+ },
+ "VID_072": {
+  "text": "Çalışırken doktor sana istirahat raporu verdiğinde maaşından kesilen günlerin parasını SGK sana nakit olarak öder. Ama e-Devlet'te IBAN tanımlamazsan o rapor parası PTT'de bekler ve haberin olmadan geri dönebilir. Yorumlara İSTİRAHAT yaz, rapor parasını hesaba alma rehberini hemen göndereyim."
+ },
+ "VID_073": {
+  "text": "Yeni kimlik kartını veya ehliyetini kaybettiysen sadece yenisini çıkarmak seni dolandırıcılardan korumaz. Kaybettiğin an Alo 199'dan ve e-Devlet'ten kilitleri açmazsan o kimlik aktif görünmeye devam eder. Yorumlara KAYIP yaz, kayıp kimlik acil güvenlik listesini hemen göndereyim."
+ },
+ "VID_074": {
+  "text": "CİMER'e yazdığın şikayetler sürekli 'ilgili birime iletildi' denilip çözümsüz kapanıyorsa kritik bir adımı atlıyorsun. Doğru başvuru türü, somut belge ve Kamu Denetçiliği hamlesiyle kurumları işlem yapmaya mecbur bırakabilirsin. Yorumlara CİMER yaz, sonuç aldıran resmi şikayet rehberini hemen göndereyim."
+ },
+ "VID_075": {
+  "text": "Telefonuna veya ev adresine hiç ulaşmayan bir ceza ya da dava tebligatı yüzünden bir gün aniden icra yiyebilirsin. Bunun tek kesin çözümü PTT'nin ücretsiz Ulusal Elektronik Tebligat sistemini, yani UETS'yi e-Devlet'ten aktif etmek. Yorumlara TEBLİGAT yaz, kurulum rehberini hemen göndereyim."
+ },
+ "VID_076": {
+  "text": "Trafik kazasından sonra aracın serviste haftalarca yatarken ulaşım için ödediğin taksi veya araç kiralama parasını karşı taraftan alabileceğini biliyor musun? Kaskon olmasa bile haklı olduğun kazada her gün için araç mahrumiyet bedeli hakkın var. Yorumlara İKAME yaz, tazminat rehberini hemen göndereyim."
+ },
+ "VID_077": {
+  "text": "Aracın hatalı park gerekçesiyle çekici tarafından götürülürken tam o sırada aracının başına yetiştiysen aracını çekemezler. Trafik Yönetmeliği çok net: Sürücü gelirse araç indirilir, çekici ve otopark parası alınmaz. Yorumlara ÇEKİCİ yaz, hatalı çekme ve hasar itiraz rehberini hemen göndereyim."
+ },
+ "VID_078": {
+  "text": "Uçuş sonunda valizin kaybolduysa veya kırık çıktıysa havaalanından dışarı adım attığın an haklarının yarısını kaybedersin. Bagaj bandından ayrılmadan tutturacağın tek bir raporla hem yeni valiz hem de acil kıyafet masraflarını havayolundan alabilirsin. Yorumlara BAGAJ yaz, tazminat rehberini hemen göndereyim."
+ },
+ "VID_079": {
+  "text": "Emeklilik hesabında 18 yaş öncesi çalışma günlerin veya geçmişteki şüpheli sigorta kayıtları yüzünden yıllarca geç emekli olabilirsin. e-Devlet'teki tek bir ekrandan çalışma hayatını tarayıp gizli harf kodlarını hemen kontrol etmelisin. Yorumlara EMEKLİLİK yaz, prim kontrol rehberini hemen göndereyim."
+ },
+ "VID_080": {
+  "text": "Estetik, diş implantı veya medikal bir işlem sonrasında beklediğin sonuç yerine ciddi bir sağlık ya da görüntü sorunu yaşadıysan doktor sorumluluktan kaçamaz. Yargıtay kararlarına göre estetik ve diş işlemleri eser sözleşmesi sayılır; doktor vaat ettiği sonucu garantilemek zorunda. Yorumlara HASTA yaz, rehberi hemen göndereyim."
+ },
+ "VID_081": {
+  "text": "Evlenirken veya boşanma sürecinde 'ev benim üzerime, eşim hak iddia edemez' ya da 'ailemden kalan miras paylaşılır' sanıyorsan büyük yanılgıdasın. Medeni Kanun'a göre hangi malların yarı yarıya paylaşıldığını ve hangilerinin kişisel kaldığını net bilmelisin. Yorumlara MAL yaz, mal paylaşımı rehberini hemen göndereyim."
+ },
+ "VID_082": {
+  "text": "29 yaşın altındaysan ve ilk kez kendi şahıs şirketini kurmayı düşünüyorsan devletin verdiği dev vergi ve Bağ-Kur muafiyetinden haberin var mı? Genç Girişimci Desteği ile 3 yıl gelir vergisi istisnası ve 1 yıl ücretsiz Bağ-Kur kazanabilirsin. Yorumlara GİRİŞİM yaz, başvuru rehberini hemen göndereyim."
+ },
+ "VID_083": {
+  "text": "Müteahhitten maketten veya inşaattan ev aldın ama teslim tarihi aylarca geçtiği halde evin hala bitmedi mi? Geciken her ay için müteahhitten güncel kira tazminatı alma, istersen sözleşmeden dönüp paranı faiziyle geri isteme hakkın var. Yorumlara KONUT yaz, gecikme tazminatı rehberini hemen göndereyim."
+ },
+ "VID_084": {
+  "text": "Polis veya savcılık seni telefonla arayıp 'ifade vermeye gel' dediğinde, hazırlanmadan ve haklarını bilmeden gidersen telafisi zor hatalar yapabilirsin. Şüpheli ya da tanık fark etmez; ifade tutanağını imzalamadan önce kullanman gereken 4 temel hakkın var. Yorumlara İFADE yaz, rehberi hemen göndereyim."
+ },
+ "VID_085": {
+  "text": "Vefat eden bir yakınının geride mal varlığı değil ağır banka ve icra borçları kaldığını öğrendiysen, 3 ay içinde harekete geçmezsen tüm borç sana kalır. Sulh Hukuk Mahkemesi'ne vereceğin tek dilekçeyle o borçlardan tamamen kurtulabilirsin. Yorumlara MİRAS yaz, reddi miras rehberini hemen göndereyim."
+ },
+ "VID_086": {
+  "text": "Bir işyeri, apartman veya komşun taktığı güvenlik kamerasını doğrudan senin evinin penceresine veya kapı girişine çevirdiyse bu açık bir hak ihlalidir. Güvenlik gerekçesi özel hayatın gizliliğinin önüne geçemez; tek bildirimle kamerayı söktürebilirsin. Yorumlara KAMERA yaz, itiraz rehberini hemen göndereyim."
+ },
+ "VID_087": {
+  "text": "Kronik hastalığın veya düzenli kullandığın ilaçların varken her ay eczanede yüksek muayene ve ilaç farkı ödüyorsan tek bir raporla bunu sıfırlayabilirsin. SGK ilaç kullanım raporu çıkardığında hem katkı payından muaf olursun hem de üç aylık ilacını tek seferde alırsın. Yorumlara İLAÇ yaz, rehberi hemen göndereyim."
+ },
+ "VID_088": {
+  "text": "KYK öğrenim kredisi borcunun ödeme zamanı geldi ama hala iş bulamadın veya yüksek lisansa başladın diye panik yapma. İcraya düşmeden e-Devlet'ten tek tıkla borcunu erteleme ve haciz riskini durdurma hakkın var. Yorumlara KYK yaz, borç erteleme rehberini hemen göndereyim."
+ },
+ "VID_089": {
+  "text": "Vergi dairesinden, belediyeden veya polisten gelen bir borcu ya da pasaport ve IMEI harcını yanlışlıkla iki kez ödediysen o para yanmıyor. Kurum kapısında beklemeden Dijital Vergi Dairesi'nden tek dilekçeyle paranı IBAN'ına geri alabilirsin. Yorumlara HARÇ yaz, online iade rehberini hemen göndereyim."
+ },
+ "VID_090": {
+  "text": "Şehirlerarası otobüs biletini iptal etmek istediğinde 'açığa alamayız, paran yanar' diyorlarsa firma açıkça yönetmeliği çiğniyor. Karayolu Taşıma Yönetmeliği'ne göre seferden 24 saat önce tam para iadesi, 12 saat önce ise 6 ay geçerli açık bilet hakkın var. Yorumlara OTOBÜS yaz, rehberi hemen göndereyim."
+ },
+ "VID_091": {
+  "text": "Özel öğrenci yurdundan dönem ortasında ayrılmak istediğinde 'yıllık senet imzaladın, tüm yılı ödemek zorundasın' diyorlarsa dur. Yasal yönetmeliğe göre ayrıldığın tarihten sonra kalan ayların parasını ödemezsin, senetlerini geri alma hakkın var. Yorumlara YURT yaz, cezasız çıkış rehberini hemen göndereyim."
+ },
+ "VID_092": {
+  "text": "Alışveriş yaptığın veya üye olduğun sitelerde kişisel verilerin sızdı mı, şifren karanlık ağda geziyor mu hiç baktın mı? KVKK'nın resmi ihlal duyurularından ve e-Devlet'teki iki aşamalı kilitle hesaplarını 1 dakikada zırhlayabilirsin. Yorumlara SIZINTI yaz, veri koruma rehberini hemen göndereyim."
+ },
+ "VID_093": {
+  "text": "Ailende ağır engelli veya bakıma muhtaç bir yakının varsa evde bakım desteği alma şartlarını ve e-Devlet başvurusunu biliyor musun? Şartları sağlayan binlerce aile prosedürü bilmediği için her ay düzenli ödenen bu devlet desteğinden yararlanamıyor. Yorumlara BAKIM yaz, başvuru rehberini hemen göndereyim."
+ },
+ "VID_094": {
+  "text": "Sağlık kurulu engelli raporun mevcut rahatsızlıklarına göre beklenenden düşük çıktıysa bu karar kesin değil ve itiraz hakkın var. İl Sağlık Müdürlüğü'ne vereceğin tek dilekçeyle başka bir hakem hastaneye sevk edilip oranını yeniden hesaplattırabilirsin. Yorumlara RAPOR yaz, itiraz rehberini hemen göndereyim."
+ },
+ "VID_095": {
+  "text": "Hastanede tedavi görürken doktorun senin rızan olmadan sağlık bilgilerini ailene ya da üçüncü kişilere vermesi yasaktır. Hasta Hakları Yönetmeliği sana dosya örneği alma, hekim seçme ve e-Nabız gizliliğini kilitleme yetkisi verir. Yorumlara MAHREM yaz, hasta hakları rehberini hemen göndereyim."
+ },
+ "VID_096": {
+  "text": "İş kurmak, işini büyütmek veya meslek edinmek istiyorsan KOSGEB'in geri ödemesiz hibe ve girişimcilik desteklerinden haberin var mı? Ama en kritik kuralı atlayıp ücretsiz eğitimi almadan dükkan açarsan bu destekleri baştan kaybedersin. Yorumlara HİBE yaz, KOSGEB rehberini hemen göndereyim."
+ },
+ "VID_097": {
+  "text": "Evde el işi, yemek, tasarım veya takı üretip internetten satıyorsan büyük şirket kurmadan Esnaf Vergi Muafiyeti belgesiyle yasal satış yapabilirsin. Ücretsiz bu belgeyle muhasebeci masrafı ödemeden ağır vergi cezalarından korunursun. Yorumlara ESNAF yaz, başvuru rehberini hemen göndereyim."
+ },
+ "VID_098": {
+  "text": "Apartmanda evcil hayvan beslediğin için yönetim veya komşun 'köpeğini ya da kedini göndereceksin' diye baskı yapıyorsa kurallar sandığın gibi değil. Tapudaki yönetim planında açık yasak yoksa ve hayvanın somut rahatsızlık vermiyorsa kimse onu evinden çıkaramaz. Yorumlara PATİ yaz, rehberi hemen göndereyim."
+ },
+ "VID_099": {
+  "text": "Üniversitede beklediğinden çok düşük bir sınav notu aldıysan ve hocan kağıdını göstermeyi reddediyorsa buna boyun eğmek zorunda değilsin. Yönetmelik gereği resmi dilekçe verdiğinde fakülte sınav kağıdını yeniden inceleyip sana yazılı cevap vermek zorunda. Yorumlara SINAV yaz, itiraz rehberini hemen göndereyim."
+ },
+ "VID_100": {
+  "text": "Devlet hastanesinde tedavi görmek için başka bir şehre sevk edildin; şehirlerarası yol paranı ve refakatçi masraflarını SGK'nın nakit ödediğini biliyor musun? Sevk belgeni kaşelettiğinde bilet ve gündelik masrafını hesabına geri alabilirsin. Yorumlara SEVK yaz, SGK yol parası rehberini hemen göndereyim."
+ },
+ "VID_101": {
+  "text": "Bankan sana sormadan kredi kartı limitini artırdıysa veya haberin olmadan hesabına Ek Hesap yani KMH tanımlayıp gizlice faiz işlettiyse bunu anında durdurabilirsin. BDDK kurallarına göre açık onayın olmadan limit artırılamaz ve haksız kesilen faiz geri alınır. Yorumlara LİMİT yaz, kapatma ve iade rehberini hemen göndereyim."
+ },
+ "VID_102": {
+  "text": "İşveren seni geçerli bir sebep göstermeden aniden işten çıkardıysa sadece kıdem tazminatıyla yetinmek zorunda değilsin. İşe iade davası açıp hem işine dönme hem de işveren almazsa 8 maaşa kadar ek tazminat alma hakkın var; ama sadece 1 ay süren var. Yorumlara İADEİŞ yaz, rehberi hemen göndereyim."
+ },
+ "VID_103": {
+  "text": "Aynı işyerinde yıllardır çalışıyorsun, yaşını beklediğin için emekli olamıyorsun ama işten kendi isteğinle ayrılıp kıdem tazminatını almak mı istiyorsun? SGK'dan alacağın tek bir yazıyla 3600 veya 7000 prim günün dolduysa istifa edip tüm tazminatını alabilirsin. Yorumlara PRİM yaz, rehberi hemen göndereyim."
+ },
+ "VID_104": {
+  "text": "Yeni evlenen kadın çalışanlar, nikah tarihinden itibaren tam 1 yıl içinde kendi isteğiyle işten ayrılıp birikmiş tüm kıdem tazminatını nakit olarak alabilir. Üstelik ihbar süresi çalışmak zorunda değilsin ve sonradan başka bir işte çalışmanda da engel yok. Yorumlara EVLİLİK yaz, rehberi hemen göndereyim."
+ },
+ "VID_105": {
+  "text": "Askere gideceğin için işten ayrılıyorsan bedelli ya da uzun dönem fark etmez, birikmiş tüm kıdem tazminatını almadan çıkışını sakın verme. Üstelik ihbar süresi çalışmak zorunda değilsin ve terhis olunca eski işyerine öncelikli geri dönme hakkın var. Yorumlara ASKERLİK yaz, rehberi hemen göndereyim."
+ },
+ "VID_106": {
+  "text": "İnternetten sipariş ettiğin ürün haftalarca kargoya verilmiyor ve satıcı seni sürekli 'tedarik aşamasında' diye oyalıyorsa beklemek zorunda değilsin. Kanunda kesin bir 30 gün tavanı var; 30 gün dolduğu an tek taraflı iptal edip paranı faiziyle geri alabilirsin. Yorumlara TESLİMAT yaz, rehberi hemen göndereyim."
+ },
+ "VID_107": {
+  "text": "Restoran veya kafede hesap geldiğinde menüde hiç yazmayan 'kuver', 'servis ücreti' veya 'masa açılış bedeli' ekledilerse o parayı ödemek zorunda değilsin. Fiyat Etiketi Yönetmeliği çok net: Kapı girişinde ve masadaki listede açıkça yazmayan tek kuruş tahsil edilemez. Yorumlara HESAP yaz, rehberi hemen göndereyim."
+ },
+ "VID_108": {
+  "text": "Sıfır kilometre otomobil aldın ama garanti süresi içinde sürekli aynı arızayı veriyor, haftalarca serviste yatıyor ve bayi sadece 'parça değiştirelim' diyorsa bunu kabul etmek zorunda değilsin. Kanuna göre sıfır araçla birebir değişim veya güncel bedel iadesi hakkın var. Yorumlara SIFIRARAÇ yaz, rehberi hemen göndereyim."
+ },
+ "VID_109": {
+  "text": "Telefonunu, bilgisayarını veya beyaz eşyanı garanti kapsamında yetkili servise verdin ama haftalardır 'parça bekliyoruz' diye oyalıyorlarsa sakın bekleme. Kanunda kesin 20 iş günü sınırı var; 10 iş gününde yedek cihaz, 20 iş gününde ise sıfır ürün veya para iadesi hakkın doğar. Yorumlara YİRMİGÜN yaz, rehberi hemen göndereyim."
+ },
+ "VID_110": {
+  "text": "Bankadan kredi çekerken kesilen yüksek dosya masrafının, konut kredisindeki fahiş ekspertiz ücretinin ve borç bitince istenen ipotek kaldırma parasının yasal sınırını biliyor musun? Fazla alınan her kuruşu son 10 yıla kadar geri alma hakkın var. Yorumlara MASRAF yaz, iade rehberini hemen göndereyim."
+ },
+ "VID_111": {
+  "text": "Evindeki elektrik, su veya doğalgaz faturası normalin üç dört katı geldiyse hemen ödeyip geçme; sayaç arızası veya hatalı okuma yüzünden başkasının tüketimini ödüyor olabilirsin. Ücretsiz sayaç muayenesi isteyip fazla faturayı iptal ettirme hakkın var. Yorumlara SAYAÇ yaz, itiraz rehberini hemen göndereyim."
+ },
+ "VID_112": {
+  "text": "Bir arkadaşın veya sosyal medyadan biri 'hesabına para gelecek, sen çekip bana ver, yüzde 10 komisyon al' diyorsa bu seni yıllarca ağır ceza mahkemesinde yargılatacak en büyük tuzaktır. Eğer bilmeden IBAN'ını kullandırdıysan kendini kurtarmanın acil bir yolu var. Yorumlara IBAN yaz, rehberi hemen göndereyim."
+ },
+ "VID_113": {
+  "text": "İkinci el telefon aldın ama birkaç hafta sonra 'IMEI numaranız klonlanmıştır, cihazınız kapanacaktır' mesajı geldiyse telefonun çöp olmuyor. Faturan varsa tek hat eşleştirmesiyle cihazı açtırabilir, faturasızsa satıcıdan paranı geri alabilirsin. Yorumlara IMEI yaz, çözüm rehberini hemen göndereyim."
+ },
+ "VID_114": {
+  "text": "Bir devlet, üniversite veya özel hastanede ameliyat öncesi senden 'bıçak parası', 'elden ekstra ödeme' ya da faturasız şahsi IBAN'a para isteniyorsa bu ağır bir suçtur. Ödemeden veya ödediysen nasıl ispatlayıp geri alacağını bilmelisin. Yorumlara BIÇAKPARASI yaz, şikayet rehberini hemen göndereyim."
+ },
+ "VID_115": {
+  "text": "Ev sahibin vergi kaçırmak için 'kirayı elden ver veya yarısını bankaya yarısını elden öde' diyorsa bunu sakın kabul etme. Güncel yasaya göre elden kira ödeyen kiracıya da ağır vergi cezası kesiliyor; üstelik ev sahibi ödemedin deyip ikinci kez icra çekebilir. Yorumlara ELDENKİRA yaz, rehberi hemen göndereyim."
+ },
+ "VID_116": {
+  "text": "Yıllar öncesinden kalan eski bir icra dosyası, fatura borcu veya senet yüzünden bir varlık şirketi seni arayıp ödeme istiyorsa hemen ödeme yapma. Kanunda kesin zamanaşımı süreleri var; borcun zamanaşımına uğradıysa icrayı tamamen düşürebilirsin. Yorumlara ZAMANAŞIMI yaz, rehberi hemen göndereyim."
+ },
+ "VID_117": {
+  "text": "Adına sahte senet düzenlenip icraya konulduysa veya senedin üstündeki imza sana ait değilse dikkat: Normal icradaki gibi 7 gün değil, sadece 5 günün var. Üstelik itiraz icra dairesine değil doğrudan İcra Mahkemesi'ne yapılır. Yorumlara SENET yaz, 5 gün itiraz rehberini hemen göndereyim."
+ },
+ "VID_118": {
+  "text": "Sosyal medyada veya WhatsApp'ta özel fotoğrafın, videon ya da ses kaydınla senden para isteyen bir şantajcı varsa asla tek kuruş ödeme. Para gönderirsen bitmez, katlanarak devam eder; ilk 1 saatte yapacağın 4 resmi hamleyle hem içeriği engelletir hem faili yakalatırsın. Yorumlara ŞANTAJ yaz, rehberi hemen göndereyim."
+ },
+ "VID_119": {
+  "text": "İşyerinde kaza geçirdin ama patronun 'hastanede evde düştüm de, iş kazası yazdırma, masrafını ben karşılarım' diyorsa bunu sakın kabul etme. İş kazasını gizlersen hem ömür boyu alabileceğin gelir hakkın hem de tüm tazminatın yanar. Yorumlara İŞKAZASI yaz, koruma rehberini hemen göndereyim."
+ },
+ "VID_120": {
+  "text": "Yeni işe başladın ve patronun 'ilk iki ay deneme süresindesin, sigortanı sonra başlatırız, beğenmezsek maaş da vermeyiz' diyorsa bu tamamen yasa dışıdır. Kanuna göre deneme süresinde bile işe girdiğin ilk gün sigortan ve tam maaşın başlamak zorunda. Yorumlara DENEME yaz, rehberi hemen göndereyim."
+ },
+ "VID_121": {
+  "text": "Ev sahibin '10 yılın doldu, hiçbir sebep göstermeden evden çıkacaksın' diyorsa tarihi yanlış hesaplıyor olabilir. Kanundaki 10 yıllık tahliye hakkı 10. yılda değil, 1 yıllık sözleşme artı 10 uzama yılı artı 1 yıl yani 12. yılın sonunda doğar. Yorumlara ONYIL yaz, doğru hesap rehberini hemen göndereyim."
+ },
+ "VID_122": {
+  "text": "Kredi kartını kapatmak için bankayı aradığında seni sürekli 'şubeye gelin', 'taksitiniz bitince arayın' veya 'bonus verelim' diye oyalayıp kapatmıyorlarsa kanunu ihlal ediyorlar. 5464 sayılı kanuna göre tek yazılı taleple banka kartını 7 gün içinde kapatmak zorunda. Yorumlara KARTKAPAT yaz, rehberi hemen göndereyim."
+ },
+ "VID_123": {
+  "text": "Düğün, nişan salonu, fotoğrafçı veya gelinlikçi için kapora verdin ama iptal edince 'kapora yanar, tek kuruş vermeyiz' diyorlarsa bu tamamen yanlış. İşletme somut bir zarar ispatlayamazsa kapora olarak ödediğin parayı iade etmek zorunda. Yorumlara DÜĞÜN yaz, kapora geri alma rehberini hemen göndereyim."
+ },
+ "VID_124": {
+  "text": "Esnaf kurye yani şahıs şirketi açtırılarak bir yemek veya kargo platformunda çalışıyorsun diye kıdem tazminatın, fazla mesain ve yıllık iznin yok sanıyorsan yanılıyorsun. Mahkemeler fiili bağımlılık varsa esnaf kuryeyi gerçek işçi sayıp tüm tazminatlarına hükmediyor. Yorumlara KURYE yaz, rehberi hemen göndereyim."
+ },
+ "VID_125": {
+  "text": "Banka ATM'sine nakit para yatırırken makine paranı yuttuysa veya para çekerken eksik verdiyse hemen oradan uzaklaşırsan ispatı zorlaşıyor. ATM başında yapacağın 30 saniyelik tek bir işlemle paranı kuruşu kuruşuna hesabına geri alabilirsin. Yorumlara ATM yaz, acil kurtarma rehberini hemen göndereyim."
+ },
+ "VID_126": {
+  "text": "Evde tadilat, mutfak dolabı veya özel mobilya yaptırdın; usta peşinatı alıp işi yarım bıraktı ya da yamuk yumuk teslim edip telefonunu açmıyorsa paranı kurtarabilirsin. Sözleşmen olmasa bile IBAN dekontun ve mesajlarınla zararını kuruşuna kadar alma hakkın var. Yorumlara TADİLAT yaz, rehberi hemen göndereyim."
+ },
+ "VID_127": {
+  "text": "Arabanı özel servise veya sanayiye tamire bıraktın; sana sormadan ekstra parçalar değiştirip fahiş fatura çıkardılarsa veya aynı arıza ertesi gün tekrar ettiyse o parayı ödemek zorunda değilsin. Değişen parçalar ve işçilik en az 6 ay garantilidir. Yorumlara SANAYİ yaz, rehberi hemen göndereyim."
+ },
+ "VID_128": {
+  "text": "İşveren seni bir akşam 'yarın işe gelme, çıkışını verdik' diyerek habersiz kapıya koyduysa sadece kıdem tazminatıyla yetinme. Kıdemine göre 2 haftadan 8 haftaya kadar brüt maaşın tutarında ihbar tazminatını da kuruşuna kadar peşin ödemek zorunda. Yorumlara İHBAR yaz, rehberi hemen göndereyim."
+ },
+ "VID_129": {
+  "text": "İşten çıkarılacağın önceden bildirildi ve ihbar süresini çalışarak geçiriyorsan, işveren sana her gün 2 saat ücretli yeni iş arama izni vermek zorunda. Üstelik bunu toplu kullanıp erken çıkabilir, patron vermezse o saatleri yüzde 100 zamlı nakit alabilirsin. Yorumlara İŞARAMA yaz, rehberi hemen göndereyim."
+ },
+ "VID_130": {
+  "text": "Patronun seni yıldırmak için aniden 'yarından itibaren başka şehre, uzak şubeye veya alt pozisyona geçeceksin, gitmezsen istifa et' diyorsa buna zorla uymak zorunda değilsin. İş Kanunu madde 22'ye göre yazılı onayın olmadan çalışma koşulların aleyhine değiştirilemez. Yorumlara ŞUBE yaz, rehberi hemen göndereyim."
+ },
+ "VID_131": {
+  "text": "Sosyal medya reklamından kapıda ödemeli ürün sipariş ettin ama parayı verip kutuyu açınca içinden taş, salatalık veya bambaşka ucuz bir çöp çıktıysa hemen vazgeçme. Kargo şirketinin parayı satıcıya aktarmasını aynı gün durdurup paranı geri alma şansın var. Yorumlara KAPIDA yaz, rehberi hemen göndereyim."
+ },
+ "VID_132": {
+  "text": "Biletin olduğu halde kapıya gittiğinde havayolu 'uçak dolu, fazla bilet satılmış, seni alamıyoruz' yani overbooking diyorsa sakın hemen kabul edip imza atma. Gönüllü olmadığın sürece anında 600 Euro'ya kadar nakit tazminat, ücretsiz otel ve ilk uçuşa geçiş hakkın var. Yorumlara UÇAKDOLU yaz, rehberi hemen göndereyim."
+ },
+ "VID_133": {
+  "text": "Geçmişte bir kredi veya kart borcunu geç ödediğin için 'kara listeye girdin, ömür boyu kredi çekemezsin' diyorlarsa bu tamamen yanlış. Borcunu kapattığın tarihten itibaren yasal 5 yıl dolduğunda olumsuz sicil kaydının tamamen silinmesi zorunludur. Yorumlara KARALİSTE yaz, sicil temizleme rehberini hemen göndereyim."
+ },
+ "VID_134": {
+  "text": "Maddi hasarlı trafik kazası yaptın, tutanağı doldurdun ama sigortadan gelen sonuçta haklı olduğun halde yüzde 100 kusurlu çıktın mı? Panik yapma; kararın açıklandığı günden itibaren 5 iş günü içinde e-Devlet'ten kusur oranına itiraz edip kararı tamamen değiştirebilirsin. Yorumlara KUSUR yaz, rehberi hemen göndereyim."
+ },
+ "VID_135": {
+  "text": "Kaza sonrası kasko veya trafik sigortası arabanı 'pert' yani ağır hasarlı ilan edip sana piyasa değerinin çok altında komik bir rakam teklif ediyorsa o ibranameyi sakın imzalama. Aracının gerçek piyasa rayiç bedelini kuruşuna kadar alma hakkın var. Yorumlara PERT yaz, itiraz rehberini hemen göndereyim."
+ },
+ "VID_136": {
+  "text": "Trafik kazası sonrası haklı olduğun halde sigorta şirketi arabanın tamirinde orijinal parça yerine ucuz yan sanayi veya çıkma parça takmaya zorluyorsa bunu kabul etme. Özellikle yeni ve garantili araçlarda orijinal parça talep etme ve farkı geri alma hakkın var. Yorumlara PARÇA yaz, rehberi hemen göndereyim."
+ },
+ "VID_137": {
+  "text": "Yolda giderken uyarı levhası olmayan derin bir belediye çukuruna veya açık rögar kapağına düşüp jantını, lastiğini ya da alt takımını kırdıysan tamir parasını cebinden ödemek zorunda değilsin. İdarenin hizmet kusuru nedeniyle tüm masrafını belediyeden veya Karayolları'ndan alabilirsin. Yorumlara ÇUKUR yaz, rehberi hemen göndereyim."
+ },
+ "VID_138": {
+  "text": "Boşanma sürecinde düğünde takılan altınların tamamı otomatik kadına aittir kuralı Yargıtay tarafından tamamen değiştirildi. Güncel içtihada göre hangi altınların kadına, hangilerinin erkeğe ve hangilerinin yarı yarıya ortak sayıldığını mutlaka bilmelisin. Yorumlara ALTIN yaz, güncel takı rehberini hemen göndereyim."
+ },
+ "VID_139": {
+  "text": "Eşin evi terk etti, eve para bırakmıyor ya da şiddet ve geçimsizlik yüzünden ayrı yaşıyorsun ama henüz boşanmak istemiyor musun? Boşanma davası açmadan da Aile Mahkemesi'nden hem kendin hem çocukların için hızlıca tedbir nafakası alabilirsin. Yorumlara NAFAKA yaz, başvuru rehberini hemen göndereyim."
+ },
+ "VID_140": {
+  "text": "Mahkeme nafakaya hükmetti ama eski eşin 'malım yok, maaşım yok' diyerek aylardır tek kuruş ödemiyorsa çaresiz değilsin. Nafaka borcunda hem emekli maaşına bile haciz konur hem de ödenmeyen her ay için 3 aya kadar tazyik hapsi kararı çıkartabilirsin. Yorumlara TAZYİK yaz, rehberi hemen göndereyim."
+ },
+ "VID_141": {
+  "text": "Fiziksel şiddet, ısrarlı takip, hakaret veya ölüm tehdidi altındaysan koruma kararı almak için darp raporu ya da şahit beklemek zorunda değilsin. 6284 sayılı kanunla tek kuruş harç ödemeden ve delil aranmadan aynı gün uzaklaştırma kararı alabilirsin. Yorumlara KORUNMA yaz, acil başvuru rehberini hemen göndereyim."
+ },
+ "VID_142": {
+  "text": "Evden yani home office çalışıyorsun diye akşam saat 10'da gelen iş mesajlarına bakmak, bilgisayarını kendi cebinden almak ve iş kazası koruması olmadan çalışmak zorunda değilsin. Uzaktan Çalışma Yönetmeliği'nin sana verdiği çok net haklar var. Yorumlara UZAKTAN yaz, rehberi hemen göndereyim."
+ },
+ "VID_143": {
+  "text": "Yarı zamanlı yani part-time çalışıyorsun ya da lise ve üniversitede zorunlu staj yapıyorsun diye 'maaş yok, izin yok, tazminat yok' diyorlarsa bu tamamen yasa dışıdır. Stajyerlere asgari ücretin en az yüzde 30'u zorunludur, part-time çalışanın da kıdem tazminatı vardır. Yorumlara STAJ yaz, rehberi hemen göndereyim."
+ },
+ "VID_144": {
+  "text": "Evlendiğinde, birinci derece yakınını kaybettiğinde veya engelli çocuğunu tedaviye götürdüğünde patronun bu günleri 'yıllık izninden düşerim' ya da 'maaşından keserim' diyorsa bu açıkça kanuna aykırıdır. İş Kanunu'nun sana verdiği ücretli mazeret izinlerini bilmelisin. Yorumlara MAZERET yaz, rehberi hemen göndereyim."
+ },
+ "VID_145": {
+  "text": "Yıllar önce çalıştığın işyerlerinden kalan, kullanmayı unuttuğun ya da haberin olmadan adına açılmış bir banka hesabı olup olmadığını biliyor musun? e-Devlet'te Türkiye Bankalar Birliği'nin tek bir ekranından Türkiye'deki tüm bankalarda adına açık hesapları saniyeler içinde görebilirsin. Yorumlara BANKALAR yaz, rehberi hemen göndereyim."
+ },
+ "VID_146": {
+  "text": "Vefat eden bir yakınının hangi bankalarda parası, altın hesabı, BES birikimi veya hayat sigortası olduğunu tek tek şube dolaşmadan öğrenebilirsin. e-Devlet ve TBB üzerinden mirasçılar için açılan tek ekranla tüm unutulan varlıkları ortaya çıkarma yolu var. Yorumlara VARİS yaz, rehberi hemen göndereyim."
+ },
+ "VID_147": {
+  "text": "Adını Google'da arattığında yıllar öncesinden kalan, artık güncelliğini yitirmiş eski bir haber, beraat ettiğin bir dava veya izinsiz fotoğrafın en üstte çıkıyorsa bunu sildirebilirsin. KVKK'nın Unutulma Hakkı kararıyla adını arama sonuçlarından temizleme yolunu bilmelisin. Yorumlara UNUTULMA yaz, rehberi hemen göndereyim."
+ },
+ "VID_148": {
+  "text": "İkinci el ilan sitelerinde 'Param Güvende' veya 'güvenli ödeme' linki diye WhatsApp'tan atılan sahte sayfaya kart bilgini girdiysen ya da IBAN'a para attıysan tuzağa düştün demektir. Bu sahte linkleri 3 saniyede tanımanın ve paranı kurtarmanın yolunu bilmelisin. Yorumlara İLAN yaz, rehberi hemen göndereyim."
+ },
+ "VID_149": {
+  "text": "Apartmanındaki bir komşun ortak bahçeyi çitle çevirip kendine kattıysa, otoparka kilitli duba koyduysa ya da çatı terasını kapatıp özel alan yaptıysa buna katlanmak zorunda değilsin. Ortak alanlar tüm dairelerin ortak mülkiyetidir; tek başvuruyla yıktırıp açtırabilirsin. Yorumlara ORTAKALAN yaz, rehberi hemen göndereyim."
+ },
+ "VID_150": {
+  "text": "Üst komşunun banyosundan veya su tesisatından tavanına sürekli su akıyor, duvarların kabarıyor ama komşun 'benden değil, kapıyı açmam' diyerek yaptırmıyorsa çaresiz değilsin. Sulh Hukuk Mahkemesi'nden hızlı delil tespitiyle hem arızayı zorla yaptırabilir hem de tüm boya ve eşya zararını alabilirsin. Yorumlara SUAKINTISI yaz, rehberi hemen göndereyim."
+ },
+ "VID_151": {
+  "text": "Yüksek Hızlı Tren yani YHT biletini iptal etmek istediğinde paran yanmıyor; üstelik trenin uzun rötar yaparsa veya sefer iptal edilirse hem kesintisiz para iadesi hem de gecikme tazminatı hakkın var. Yorumlara TREN yaz, TCDD yolcu hakları ve bilet iade rehberini hemen göndereyim."
+ },
+ "VID_152": {
+  "text": "Hava muhalefeti veya teknik arıza nedeniyle feribot ya da deniz otobüsü seferin iptal edildiğinde firma seni 'sadece başka güne açığa alırız, para iadesi yok' diyerek geçiştiremez. Deniz yolu yolcu haklarına göre yüzde 100 kesintisiz nakit iade seçme hakkın var. Yorumlara FERİBOT yaz, rehberi hemen göndereyim."
+ },
+ "VID_153": {
+  "text": "Ev sahibin seni evden çıkarmak için elektriğini, suyunu, doğalgazını kapattırdıysa ya da kapının kilidini değiştirip eşyalarını dışarı atmaya kalktıysa bu sıradan bir kira kavgası değil, doğrudan hapis cezalı bir suçtur. İlk dakikada yapman gereken 4 hamleyi bilmelisin. Yorumlara KİLİT yaz, rehberi hemen göndereyim."
+ },
+ "VID_154": {
+  "text": "Evi tutarken yazılı kira sözleşmesi yapmadın ya da sözleşmenin üstünde noter onayı yok diye ev sahibin 'sözleşmen geçersiz, yarın çık' diyorsa buna sakın inanma. Türk Borçlar Kanunu'na göre sözlü kira sözleşmesi bile yüzde 100 geçerlidir; banka dekontun en güçlü kalkanındır. Yorumlara SÖZLÜ yaz, rehberi hemen göndereyim."
+ },
+ "VID_155": {
+  "text": "Artık kırtasiyeden kağıt kira kontratı alıp sahte imza, kayıp sayfa veya sonradan tarih ekleme riskine girmek zorunda değilsin. e-Devlet üzerinden ev sahibi, kiracı ve emlakçı onaylı, barkodlu resmi kira sözleşmesini 3 dakikada ücretsiz oluşturabilirsin. Yorumlara KONTRAT yaz, rehberi hemen göndereyim."
+ },
+ "VID_156": {
+  "text": "Ev veya arsa alırken daha az tapu harcı ödemek için tapuda satış bedelini belediye rayiç değerinden düşük gösterdiysen, 5 yıl boyunca kapında dev bir vergi cezası riski bekliyor. Ama Maliye tespit etmeden önce tek bir pişmanlık dilekçesiyle sıfır vergi cezası ödeyerek kendini kurtarabilirsin. Yorumlara TAPUHARCI yaz, rehberi hemen göndereyim."
+ },
+ "VID_157": {
+  "text": "Hisseli tapulu bir arsa, tarla veya daire satın aldın ama diğer hissedarlara noterden resmi bildirim yapmadıysan dikkat: Diğer hissedarlardan biri 2 yıl içinde Ön Alım yani Şufa davası açıp tapunu ödediğin fiyattan elinden alabilir. Kendini 3 ayda kilitlemenin yolunu bilmelisin. Yorumlara HİSSELİ yaz, rehberi hemen göndereyim."
+ },
+ "VID_158": {
+  "text": "Bir sabah mobil bankacılığa girdin ve hesabında 'bloke / tedbir' uyarısı gördün ama icra borcun da yok mu? Hesabına MASAK veya savcılık kaynaklı tedbir konulmuş olabilir; sebebini öğrenip haksız blokeyi kaldırmanın çok net bir hukuki yolu var. Yorumlara BLOKE yaz, rehberi hemen göndereyim."
+ },
+ "VID_159": {
+  "text": "Kredi kartı veya ihtiyaç kredisi taksitlerini ödeyemez hale geldiysen, bankanın seni icraya vermesi için geçmesi gereken kesin bir 90 gün kuralı var. İcraya düşüp avukatlık masrafı ödemeden önce BDDK yapılandırma hakkını nasıl kullanacağını bilmelisin. Yorumlara YAPILANDIRMA yaz, rehberi hemen göndereyim."
+ },
+ "VID_160": {
+  "text": "Yeni bir işe girdiğinde haberin olmadan maaşından her ay Otomatik Bireysel Emeklilik yani BES kesintisi yapılıyor. İlk 2 ay içinde tek mesajla kesintisiz çıkıp paranı geri alabileceğini, kalırsan da evlilik veya ev alımında kısmi çekim hakkın olduğunu biliyor musun? Yorumlara BES yaz, rehberi hemen göndereyim."
+ },
+ "VID_161": {
+  "text": "Yüzde 40 ve üzeri engelli sağlık kurulu raporun varsa ve sigortalı çalışıyorsan, hem her ay maaşından kesilen gelir vergisini azaltabilir hem de yaş şartına takılmadan çok daha erken emekli olabilirsin. Dijital Vergi Dairesi'nden başvuru yolunu bilmelisin. Yorumlara VERGİİNDİRİM yaz, rehberi hemen göndereyim."
+ },
+ "VID_162": {
+  "text": "Engelli sağlık kurulu raporunla ÖTV ödemeden sıfır araç almayı planlıyorsan, son düzenlemeyle değişen yerlilik oranı, 10 yıl satış yasağı ve raporda mutlaka yazması gereken kritik ibareyi bilmeden başvuru yapma. Yorumlara ÖTV yaz, güncel engelli araç rehberini hemen göndereyim."
+ },
+ "VID_163": {
+  "text": "Okula giden çocuğunun eğitim, kırtasiye, beslenme ve temel ihtiyaçlarını karşılamakta zorlanıyorsan Aile Bakanlığı'nın her ay düzenli nakit ödediği SED yani Sosyal ve Ekonomik Destek yardımından haberin var mı? e-Devlet'ten 2 dakikada başvurabilirsin. Yorumlara SED yaz, rehberi hemen göndereyim."
+ },
+ "VID_164": {
+  "text": "65 yaşını doldurmuş ve emekli maaşı olmayan büyüklerin ya da yüzde 40 ve üzeri engelli raporu bulunan yakınların için devletin her ay düzenli ödediği yaşlılık ve engelli aylığını biliyor musun? Gelir şartı sadece kişinin kendisi ve eşine göre hesaplanır. Yorumlara AYLIK yaz, başvuru rehberini hemen göndereyim."
+ },
+ "VID_165": {
+  "text": "Eşini kaybettiysen hem SGK üzerinden ölüm yani dul-yetim aylığı bağlatma hem de sosyal güvencen yoksa Aile Bakanlığı'ndan her ay düzenli nakit yardım alma hakkın var. Üstelik dul aylığı için eşin sadece 900 gün SSK primi olması bile yeterli. Yorumlara DULAYLIĞI yaz, rehberi hemen göndereyim."
+ },
+ "VID_166": {
+  "text": "Sigortalı veya emekli bir yakınını kaybettiğinde, cenaze masraflarına destek için SGK tarafından aileye tek seferlik nakit Cenaze Ödeneği verildiğini biliyor musun? Çoğu aile bilmediği için çekmiyor; üstelik vefattan itibaren tam 5 yıl içinde geriye dönük alma hakkın var. Yorumlara CENAZE yaz, rehberi hemen göndereyim."
+ },
+ "VID_167": {
+  "text": "Anne veya babasından SGK yetim aylığı alan kız çocukları evlendiklerinde aylıkları kesilir ama devlet onlara tam 24 aylık maaş tutarında toplu nakit Çeyiz Parası yani Evlenme Ödeneği öder. Evlendikten sonra 5 yıl içinde bunu nasıl alacağını bilmelisin. Yorumlara ÇEYİZ yaz, rehberi hemen göndereyim."
+ },
+ "VID_168": {
+  "text": "Ailenden farklı bir şehirde üniversite okuyorsan, devletin sosyal yardım alan ailelerin öğrencilerine yılda 4 kez gidiş-dönüş şehirlerarası bilet parası ödediğini biliyor musun? Ayrıca KYK yurt nakil ve burs itiraz haklarını tek ekrandan kullanabilirsin. Yorumlara ÖĞRENCİ yaz, rehberi hemen göndereyim."
+ },
+ "VID_169": {
+  "text": "YKS, KPSS, ALES veya DGS sonucun açıklandığında netlerinin kendi hesapladığından çok farklı geldiğini gördüysen kaderine razı olma. ÖSYM AİS ekranından hem kendi optik cevap kağıdını ücretsiz görüntüleyebilir hem de 10 gün içinde resmi inceleme itirazı yapabilirsin. Yorumlara ÖSYM yaz, rehberi hemen göndereyim."
+ },
+ "VID_170": {
+  "text": "Üniversitede haksız yere kopya suçlaması, kınama veya okuldan uzaklaştırma disiplin cezası aldıysan siciline işlemeden iptal ettirebilirsin. Savunma hakkın verilmeden veya somut delil olmadan verilen her disiplin cezası 15 günlük itiraz ve idare mahkemesiyle bozulur. Yorumlara DİSİPLİN yaz, rehberi hemen göndereyim."
+ },
+ "VID_171": {
+  "text": "Okul servis şirketi belediyenin açıkladığı resmi UKOME tarifesinin üstünde fahiş ücret istiyorsa, rehber personel olmadan çocuk taşıyorsa veya kayıt sildirince kalan parayı iade etmiyorsa bu açıkça yönetmeliğe aykırıdır. Tek şikayetle fazla ücreti geri alabilirsin. Yorumlara SERVİSOKUL yaz, rehberi hemen göndereyim."
+ },
+ "VID_172": {
+  "text": "e-Devlet'ten Tüketici Hakem Heyeti'ne başvurdun, haklı çıktın ama firma kararı umursamayıp paranı hala ödemiyor mu? Karar elinde beklemek zorunda değilsin; avukat bile tutmadan o kararla firmaya doğrudan ilamlı icra koyup paranı faiziyle alabilirsin. Yorumlara İLAMLI yaz, rehberi hemen göndereyim."
+ },
+ "VID_173": {
+  "text": "Yemek, market veya bilet sitelerinde ürün fiyatını ucuz gösterip tam ödeme ekranında son saniyede sürpriz 'hizmet bedeli', 'poşet/paketleme ücreti' veya 'platform komisyonu' ekliyorlarsa bu karanlık tasarım ve açıkça yasaktır. Bu gizli ücretleri şikayet edip geri alabilirsin. Yorumlara SEPET yaz, rehberi hemen göndereyim."
+ },
+ "VID_174": {
+  "text": "Yeni aldığın buzdolabı, çamaşır makinesi veya koltuk takımı arızalı ve ayıplı çıktığında satıcı 'değiştiririz ama sökme, kargo ve taşıma parasını sen ödeyeceksin' diyorsa sakın tek kuruş ödeme. Kanuna göre ayıplı üründe tüm nakliye, sökme ve yeniden kurulum masrafı satıcıya aittir. Yorumlara NAKLİYE yaz, rehberi hemen göndereyim."
+ },
+ "VID_175": {
+  "text": "İnternetten satın aldığın dijital oyun, yazılım lisansı, e-kitap veya online eğitim paketi açılmıyor, bozuk çalışıyor ya da vaat edilen içeriği sunmuyorsa satıcı 'dijital üründe iade olmaz' diyerek paranı yakamaz. Ayıplı dijital içerikte kesin para iadesi hakkın var. Yorumlara DİJİTAL yaz, rehberi hemen göndereyim."
+ },
+ "VID_176": {
+  "text": "Yıllar önce bitirdiğin küçük bir adli para cezası veya cezan hala e-Devlet adli sicil yani sabıka kaydında çıkıp iş başvurularında önüne engel oluyor mu? İnfazı tamamlanan sabıka ve arşiv kayıtlarını dilekçeyle sildirmenin kesin yasal yolunu bilmelisin. Yorumlara SABIKA yaz, rehberi hemen göndereyim."
+ },
+ "VID_177": {
+  "text": "Kimliğindeki adında veya soyadında yazım hatası, gülünç anlam ya da çevrende hiç kullanılmayan başka bir isim varsa bunu değiştirmek artık yıllar sürmüyor. Hangi durumda mahkemesiz nüfustan, hangi durumda tek celsede isim değiştirebileceğini bilmelisin. Yorumlara İSİM yaz, rehberi hemen göndereyim."
+ },
+ "VID_178": {
+  "text": "Boşandığında kural olarak bekarlık soyadına dönülür ama iş hayatında, akademik yayınlarda veya çocuklarınla aynı soyadı taşımak için eski eşinin soyadını kullanmaya devam etmek istiyorsan buna izin alma hakkın var. Aile Mahkemesi'nden bunu nasıl alacağını bilmelisin. Yorumlara SOYADI yaz, rehberi hemen göndereyim."
+ },
+ "VID_179": {
+  "text": "Boşanma sonrası mahkeme gününde çocuğunu görmeni eski eşin kasıtlı olarak engelliyorsa artık icra memuru tutup binlerce lira harç ödemek zorunda değilsin. Adli Destek ve Mağdur Hizmetleri Müdürlüğü yani ADM üzerinden tek kuruş ödemeden uzman psikolog eşliğinde çocuğunu teslim alabilirsin. Yorumlara VELAYET yaz, rehberi hemen göndereyim."
+ },
+ "VID_180": {
+  "text": "Bir şirkette maaşlı çalışırken yeni bir yazılım, teknik buluş veya endüstriyel tasarım geliştirdiysen 'maaşını ödedik, her şey şirketin' diyerek seni sıfır ödülle geçiştiremezler. Sınai Mülkiyet Kanunu'na göre hizmet buluşunda şirketten ek bedel isteme hakkın var. Yorumlara BULUŞ yaz, rehberi hemen göndereyim."
+ },
+ "VID_181": {
+  "text": "Çektiğin bir fotoğrafı, hazırladığın videoyu, çizimini veya müzik eserini bir marka, haber sitesi ya da Instagram sayfası senden izinsiz kullanıp ticari kazanç sağlıyorsa sadece sildirmekle kalma. Telif Kanunu madde 68'e göre piyasa değerinin tam 3 katına kadar nakit tazminat alabilirsin. Yorumlara TELİF yaz, rehberi hemen göndereyim."
+ },
+ "VID_182": {
+  "text": "Esnaf veya işletme sahibisin ve rakiplerin sahte hesaplardan Google Haritalar profiline organize 1 yıldızlı iftira yorumları yağdırıp puanını mı düşürüyor? Çaresizce izlemek zorunda değilsin; hem Google itirazıyla hem de Sulh Ceza kararıyla o sahte yorumları sildirip tazminat davası açabilirsin. Yorumlara YORUM yaz, rehberi hemen göndereyim."
+ },
+ "VID_183": {
+  "text": "Kredi kartında yıl boyunca biriktirdiğin puanları veya uçuş millerini banka yıl sonunda sana önceden haber vermeden bir gecede sıfırladıysa o puanlar yanmıyor. Yasal bildirim yapılmadan silinen tüm kart puanlarını geri yükletme hakkın var. Yorumlara PUAN yaz, itiraz rehberini hemen göndereyim."
+ },
+ "VID_184": {
+  "text": "Banka şubesinde kiralık kasa tuttuğunda, soygun, yangın veya su baskını yüzünden altınların ya da nakit paran kaybolursa banka 'içinde ne olduğunu bilmiyorduk, sorumlu değiliz' diyemez. Ama haklı çıkman için kasaya eşya koyarken yapman gereken tek bir kritik ispat hamlesi var. Yorumlara KASA yaz, rehberi hemen göndereyim."
+ },
+ "VID_185": {
+  "text": "Araç muayenesinde yani TÜVTÜRK'te aracına haksız yere ağır kusur yazılıp muayeneden bırakıldıysan ya da görevli testi yaparken aracına zarar verdiyse susma. 1 ay içinde ücretsiz muayene tekrarı ve hatalı kusura resmi itiraz hakkın var. Yorumlara MUAYENE yaz, rehberi hemen göndereyim."
+ },
+ "VID_186": {
+  "text": "Yıllar önce sattığın, hurdaya ayırdığın, pert olan veya çalınan bir aracın Motorlu Taşıtlar Vergisi yani MTV borcu hala e-Devlet'te adına işlemeye devam ediyorsa tek kuruş ödeme. Dijital Vergi Dairesi'nden tek dilekçeyle o hatalı vergiyi tamamen sildirebilirsin. Yorumlara MTV yaz, rehberi hemen göndereyim."
+ },
+ "VID_187": {
+  "text": "Trafik kazasında yaralandıysan, haftalarca çalışamadıysan veya vücudunda kalıcı hasar kaldıysa sadece hastane tedavin değil; kazanç kaybın, bakıcı giderin ve maluliyet tazminatın da sigortadan ödenir. Ama kapına gelen hasar takipçilerine sakın vekalet verme. Yorumlara YARALANMA yaz, rehberi hemen göndereyim."
+ },
+ "VID_188": {
+  "text": "Devlet hastanesinden haftalardır MHRS randevusu bulamıyorsan ya da randevunu onaylamayı unuttuğun için 15 gün randevu yasağı yediysen sistemin gizli kurallarını bilmiyorsun demektir. MHRS Talep Oluştur özelliği ve onay kuralıyla nasıl hızlı randevu alacağını anlatıyorum. Yorumlara MHRS yaz, rehberi hemen göndereyim."
+ },
+ "VID_189": {
+  "text": "Devlet veya üniversite hastanesinde yapılan yanlış ameliyat, yanlış teşhis ya da ağır tıbbi ihmal yani malpraktis yüzünden kalıcı zarar gördüysen, özel hastanedeki gibi doğrudan doktora dava açarsan davan reddedilir. 1 yıllık ön başvuru şartını ve doğru mahkemeyi mutlaka bilmelisin. Yorumlara İHMAL yaz, rehberi hemen göndereyim."
+ },
+ "VID_190": {
+  "text": "Özel hastanede ameliyat veya doğum öncesi SGK'nın zaten karşıladığı stent, protez, dikiş ipi, serum veya kan grubu tahlili için senden ekstra 'malzeme farkı' isteniyorsa buna hemen ödeme yapma. Hangi tıbbi malzemelerden tek kuruş fark alınamayacağını bilmelisin. Yorumlara MALZEME yaz, rehberi hemen göndereyim."
+ },
+ "VID_191": {
+  "text": "Diş tedavisi, kanal, dolgu, protez ve 18 yaş altı çocukların tel tedavisi yani ortodonti için özel kliniklere servet ödemek zorunda değilsin. SGK'nın devlet hastanelerinde ücretsiz karşıladığı ve hatta özel diş kliniğine sevk hakkı tanıdığı kuralları biliyor musun? Yorumlara DİŞ yaz, rehberi hemen göndereyim."
+ },
+ "VID_192": {
+  "text": "Eczaneye gittiğinde ilacın 'yok' denilip fahiş fiyata başka takviye satılmaya çalışılıyorsa, nöbetçi eczane normalden fazla ücret alıyorsa ya da ilacının karekodu okutulmadan veriliyorsa bu yasaktır. İlaç Takip Sistemi ile gerçek resmi fiyatı saniyeler içinde kontrol edebilirsin. Yorumlara ECZANE yaz, rehberi hemen göndereyim."
+ },
+ "VID_193": {
+  "text": "Oturduğun bina kentsel dönüşüme girip riskli yapı ilan edildiyse, sadece ev sahiplerine değil kiracılara da devletin karşılıksız taşınma ve kira yardımı verdiğini biliyor musun? Üstelik başvuru müdürlüğe gitmeden e-Devlet'ten 2 dakikada yapılıyor. Yorumlara DÖNÜŞÜM yaz, rehberi hemen göndereyim."
+ },
+ "VID_194": {
+  "text": "Apartmanındaki asansörde kırmızı renkli kontrol etiketi yapıştırıldığı halde yönetici hala asansörü çalıştırıyorsa hayatın ciddi tehlikede demektir. Kırmızı etiketli asansörü kullanmak kesinlikle yasaktır; tek telefonla mühürletip yönetimi zorla tamire mecbur bırakabilirsin. Yorumlara ASANSÖR yaz, rehberi hemen göndereyim."
+ },
+ "VID_195": {
+  "text": "Evinde elektrik kesintisi 10-12 saati aştıysa ya da yıl içinde sürekli sık sık kesinti yaşanıyorsa sadece beklemek zorunda değilsin. EPDK yönetmeliğine göre uzun süreli ve sık kesintilerde dağıtım şirketi her aboneye otomatik nakit tazminat ödemek zorunda. Yorumlara KESİNTİ yaz, sorgulama rehberini hemen göndereyim."
+ },
+ "VID_196": {
+  "text": "Tüm gün evde beklediğin halde kargo şirketi kapını bile çalmadan 'geldik, evde yoktunuz, şubeden gel al' mesajı atıyorsa bunu kabullenip şubeye yürümek zorunda değilsin. BTK Posta Hizmetleri Yönetmeliği gereği kargoyu kapına getirmek zorundalar; tek şikayetle ceza kestirebilirsin. Yorumlara ŞUBEAL yaz, rehberi hemen göndereyim."
+ },
+ "VID_197": {
+  "text": "Kuru temizlemeye veya terziye verdiğin takım elbise, gelinlik ya da pahalı kabanın yakıldı, çekti ya da boyası mahvolduysa işletme 'sadece temizleme ücretini geri vereyim' diyemez. Kanuna göre sadece temizleme parasını değil, zarar gören kıyafetinin tam bedelini ödemek zorunda. Yorumlara TERZİ yaz, rehberi hemen göndereyim."
+ },
+ "VID_198": {
+  "text": "Boşanma, nafaka, kira, işçi alacağı veya icra davan var ama avukat tutacak ve mahkeme harcı ödeyecek paran yok diye hakkından vazgeçme. Baroların Adli Yardım sistemi sayesinde maddi durumu yetersiz vatandaşlara devlet tamamen ücretsiz avukat atıyor. Yorumlara AVUKAT yaz, başvuru rehberini hemen göndereyim."
+ },
+ "VID_199": {
+  "text": "Yurt dışına çıkarken ödediğin çıkış harcını uçuş iptal olduğu için kullanmadıysan, pasaport harcını yatırıp vazgeçtiysen ya da Schengen vizesi haksız reddedildiyse hemen paranı yakma. Hem kullanılmayan harçları online geri alabilir hem vize reddine resmi itiraz edebilirsin. Yorumlara VİZE yaz, rehberi hemen göndereyim."
+ },
+ "VID_200": {
+  "text": "Bir belediyeye, okula, SGK'ya, bankaya veya şirkete hakkını aramak için sözlü konuştuğunda hep geçiştiriliyorsan tek sebebi yazılı dilekçe vermemen. 3071 sayılı Dilekçe Hakkı Kanunu'na göre doğru formatta verdiğin dilekçeye kurum 30 gün içinde yazılı cevap vermek zorunda. Yorumlara DİLEKÇE yaz, şablon rehberini hemen göndereyim."
+ }
+}

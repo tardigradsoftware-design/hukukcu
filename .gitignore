@@ -1,0 +1,5 @@
+node_modules/
+out/
+public/build/
+.serena/cache/
+.serena/project.local.yml
