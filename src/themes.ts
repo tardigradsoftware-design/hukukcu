@@ -15,6 +15,7 @@ const FONTS: [string, string][] = [
   ["ArchivoBlack", "400"],
   ["JetBrainsMono", "400"],
   ["JetBrainsMono", "700"],
+  ["CormorantGaramond", "700"],
 ];
 for (const [family, weight] of FONTS) {
   loadFont({ family, weight, url: staticFile(`fonts/${family}-${weight}.ttf`), format: "truetype" });
