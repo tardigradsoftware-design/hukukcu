@@ -1,0 +1,21 @@
+{
+  "id": "VID_001",
+  "kind": "kisa",
+  "not": "w: [ilk kelime, son kelime] (prepare çıktısındaki numaralar). Şablonlar: icon, pair, trio, alert, counter, stamp, phone, cta",
+  "scenes": [
+    { "w": [0, 3], "template": "phone", "icons": ["device-mobile", "coins"], "label": "E-DEVLET", "query": "adıma kayıtlı ödemeler" },
+    { "w": [4, 6], "template": "icon", "icons": ["eye-off"], "label": "HABERİN YOK" },
+    { "w": [7, 10], "template": "pair", "icons": ["building-bank", "user"], "label": "DEVLET → SEN" },
+    { "w": [11, 13], "template": "stamp", "icons": ["cash-banknote"], "label": "BEKLEYEN PARA", "stamp": "SENİN" },
+    { "w": [14, 15], "template": "icon", "icons": ["receipt-refund"], "label": "SAĞLIK İADESİ" },
+    { "w": [16, 19], "template": "icon", "icons": ["file-dollar"], "label": "SİGORTA ALACAĞI" },
+    { "w": [20, 23], "template": "icon", "icons": ["pig-money"], "label": "EMEKLİLİK KESİNTİSİ" },
+    { "w": [24, 25], "template": "alert", "icons": ["hourglass-low"], "label": "SÜRE DOLUYOR" },
+    { "w": [26, 29], "template": "pair", "icons": ["coins", "lock-dollar"], "label": "ZAMANAŞIMI → DEVLET" },
+    { "w": [30, 32], "template": "cta" },
+    { "w": [33, 35], "template": "phone", "icons": ["device-mobile", "zoom-money"], "label": "SORGULAMA", "query": "unutulan paralar" },
+    { "w": [36, 38], "template": "icon", "icons": ["stopwatch"], "label": "SANİYELER İÇİNDE" },
+    { "w": [39, 41], "template": "pair", "icons": ["cash-banknote", "wallet"], "label": "HESABINA" },
+    { "w": [42, 44], "template": "trio", "icons": ["file-text", "checklist", "send"], "labels": ["REHBER", "ADIMLAR", "GÖNDER"] }
+  ]
+}

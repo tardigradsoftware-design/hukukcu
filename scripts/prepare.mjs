@@ -5,6 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { synthAmbience } from "./synth.mjs";
+import { buildScenes } from "./scenes.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -173,6 +174,9 @@ export function prepare(id, kind = "kisa") {
     seed: parseInt(id.replace(/\D/g, ""), 10) || 1,
   });
 
+  // 8) Sahne planı + ikon verisi
+  const { scenes, icons, source: sceneSource } = buildScenes({ root, id, kind, words, phrases: outPhrases, ctaWord });
+
   const timeline = {
     id,
     kind,
@@ -182,13 +186,16 @@ export function prepare(id, kind = "kisa") {
     words,
     beats: outBeats,
     phrases: outPhrases,
+    scenes,
+    icons,
+    sceneSource,
     ctaWord,
     endScreenId: entry.endScreenId ?? null,
   };
   const outPath = path.join(buildDir, `${id}_${kind}.json`);
   fs.writeFileSync(outPath, JSON.stringify(timeline, null, 1));
   console.log(
-    `${id} ${kind}: ${duration.toFixed(2)} sn, ${words.length} kelime, ${outBeats.length} vuruş, ${outPhrases.length} ifade, ${silences.length} sessizlik, CTA=${ctaWord}`,
+    `${id} ${kind}: ${duration.toFixed(2)} sn, ${words.length} kelime, ${outBeats.length} vuruş, ${outPhrases.length} ifade, ${scenes.length} sahne (${sceneSource}), ${silences.length} sessizlik, CTA=${ctaWord}`,
   );
   return timeline;
 }

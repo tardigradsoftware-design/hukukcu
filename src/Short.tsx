@@ -9,6 +9,7 @@ import { Viral } from "./styles/Viral";
 import { Illustrasyon } from "./styles/Illustrasyon";
 import { Kinetik } from "./styles/Kinetik";
 import { Pro } from "./styles/Pro";
+import { Sahne } from "./styles/Sahne";
 import type { VideoProps } from "./types";
 
 // Stil seçici: her stil ayrı bir video dili (yerleşim, hareket, ses).
@@ -23,6 +24,7 @@ export const STYLES = {
   dosya: Dosya,
   haber: Haber,
   kanun: Kanun,
+  sahne: Sahne,
 } as const;
 
 export const Short: React.FC<VideoProps> = (props) => {

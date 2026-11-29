@@ -37,11 +37,11 @@ const styles = stylesArg.split(",");
 for (const style of styles) {
   const ambience = `build/${id}_${kind}_${style}_amb.wav`;
   // görsel stil -> ses tasarımı
-  const SOUND = { dosya: "belge", haber: "ekran", kanun: "kinetik" };
+  const SOUND = { dosya: "belge", haber: "ekran", kanun: "kinetik", sahne: "pro" };
   synthAmbience({
     style: SOUND[style] ?? style,
     duration: timeline.duration + 1.5,
-    beats: (style === "pro" || style === "haber" || style === "kanun" ? timeline.phrases : timeline.beats).map((b) => b.start),
+    beats: (style === "sahne" ? timeline.scenes : style === "pro" || style === "haber" || style === "kanun" ? timeline.phrases : timeline.beats).map((b) => b.start),
     words: timeline.words.map((w) => w.start),
     ctaStart: timeline.beats.find((b) => b.cta)?.start ?? null,
     out: path.join(root, "public", ambience),
