@@ -1,5 +1,8 @@
 import React from "react";
 import { Belge } from "./styles/Belge";
+import { Dosya } from "./styles/Dosya";
+import { Haber } from "./styles/Haber";
+import { Kanun } from "./styles/Kanun";
 import { Ekran } from "./styles/Ekran";
 import { Sohbet } from "./styles/Sohbet";
 import { Viral } from "./styles/Viral";
@@ -17,6 +20,9 @@ export const STYLES = {
   sohbet: Sohbet,
   ekran: Ekran,
   pro: Pro,
+  dosya: Dosya,
+  haber: Haber,
+  kanun: Kanun,
 } as const;
 
 export const Short: React.FC<VideoProps> = (props) => {

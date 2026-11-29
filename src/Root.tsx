@@ -1,6 +1,7 @@
 import React from "react";
 import { CalculateMetadataFunction, Composition, staticFile } from "remotion";
 import { Short } from "./Short";
+import { Lab } from "./lab/Lab";
 import type { Timeline, VideoProps } from "./types";
 
 const FPS = 30;
@@ -29,5 +30,6 @@ export const Root: React.FC = () => (
       defaultProps={{ id: "VID_001", kind: "kisa", style: "illustrasyon" } as VideoProps}
       calculateMetadata={calc}
     />
+    <Composition id="Lab" component={Lab as React.FC<any>} width={1080} height={1920} fps={FPS} durationInFrames={300} defaultProps={{ motion: "stampSlam" }} />
   </>
 );

@@ -14,7 +14,7 @@ const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
 const CARD = 620;
 
-const VisualView: React.FC<{ v: Visual; t: number; cta: string | null; u: number }> = ({ v, t, cta, u }) => {
+export const VisualView: React.FC<{ v: Visual; t: number; cta: string | null; u: number }> = ({ v, t, cta, u }) => {
   if (v.kind === "picto") {
     const P = PICTOS[v.id];
     return (

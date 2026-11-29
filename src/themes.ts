@@ -12,6 +12,7 @@ const FONTS: [string, string][] = [
   ["IBMPlexMono", "500"],
   ["IBMPlexMono", "700"],
   ["Caveat", "700"],
+  ["ArchivoBlack", "400"],
 ];
 for (const [family, weight] of FONTS) {
   loadFont({ family, weight, url: staticFile(`fonts/${family}-${weight}.ttf`), format: "truetype" });
