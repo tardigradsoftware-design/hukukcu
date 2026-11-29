@@ -20,7 +20,7 @@ export function synthAmbience({ style = "illustrasyon", duration, beats, words =
   const R = new Float32Array(n);
   const rand = mulberry32(seed * 9973);
 
-  const isIll = style === "illustrasyon";
+  const isIll = style === "illustrasyon" || style === "sohbet" || style === "ekran";
   // --- 1) Ambiyans pad: düşük akor, yavaş LFO, hafif detune ---
   const roots = [110, 98, 116.54, 103.83]; // A2, G2, A#2, G#2
   const root = roots[seed % roots.length];
@@ -148,7 +148,31 @@ export function synthAmbience({ style = "illustrasyon", duration, beats, words =
     });
   }
 
-  if (style === "kinetik") {
+  if (style === "sohbet" || style === "ekran") {
+    const blip = (at, f0, f1, gain) => {
+      const s0 = Math.floor(at * SR);
+      for (let j = 0; j < 0.12 * SR && s0 + j < n; j++) {
+        if (s0 + j < 0) continue;
+        const t = j / SR;
+        const f = f0 + (f1 - f0) * Math.min(1, t / 0.06);
+        const v = Math.sin(2 * Math.PI * f * t) * Math.exp(-t * 30) * gain;
+        L[s0 + j] += v;
+        R[s0 + j] += v;
+      }
+    };
+    beats.forEach((b, i) => {
+      if (style === "sohbet") {
+        blip(b, 700, 1150, 0.09);
+      } else {
+        if (i > 0) addWhoosh(b, 0.22, 0.08);
+        for (let k = 0; k < 8; k++) addNoiseBurst(b + 0.05 + k * 0.055, 0.012, 0.07, 0.98);
+        blip(b + 1.4, 880, 1320, 0.06);
+        blip(b + 1.5, 1320, 1760, 0.05);
+      }
+    });
+  }
+
+  if (style === "kinetik" || style === "viral") {
     // alçak gerilim uğultusu (müzik değil): titreşen sub + gürültü
     for (let i = 0; i < n; i++) {
       const t = i / SR;
