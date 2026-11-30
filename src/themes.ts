@@ -20,6 +20,9 @@ const FONTS: [string, string][] = [
 for (const [family, weight] of FONTS) {
   loadFont({ family, weight, url: staticFile(`fonts/${family}-${weight}.ttf`), format: "truetype" });
 }
+// Değişken fontlar (v6 stili): Archivo genişlik 62–125 %, Geist ağırlık 100–900
+loadFont({ family: "Arc", url: staticFile("fonts/ArchivoVar.ttf"), format: "truetype", weight: "100 900", stretch: "62% 125%" });
+loadFont({ family: "Geist", url: staticFile("fonts/GeistVar.ttf"), format: "truetype", weight: "100 900" });
 const inter = { fontFamily: "Inter" };
 const anton = { fontFamily: "Anton" };
 const poppins = { fontFamily: "Poppins" };
