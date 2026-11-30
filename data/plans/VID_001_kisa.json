@@ -1,21 +1,623 @@
 {
-  "id": "VID_001",
-  "kind": "kisa",
-  "not": "w: [ilk kelime, son kelime]. Şablonlar: icon, pair, trio, alert, counter, stamp, phone, cta. Manşet stili ek alanlar: head [siyah satır, kırmızı satır], note (el yazısı), tags [etiketler], dark (siyah sahne)",
-  "scenes": [
-    { "w": [0, 3], "template": "phone", "icons": ["device-mobile", "coins"], "label": "E-DEVLET", "query": "adıma kayıtlı ödemeler", "head": ["E-DEVLET'TE", "ADINA PARA"] },
-    { "w": [4, 6], "template": "icon", "icons": ["eye-off"], "label": "HABERİN YOK", "head": ["HABERİN", "YOK"], "note": "haberin bile olmadan..." },
-    { "w": [7, 10], "template": "pair", "icons": ["building-bank", "user"], "label": "DEVLET → SEN", "head": ["DEVLET", "SANA BORÇLU"] },
-    { "w": [11, 13], "template": "stamp", "icons": ["cash-banknote"], "label": "BEKLEYEN PARA", "stamp": "SENİN", "head": ["BEKLEYEN", "PARA"] },
-    { "w": [14, 15], "template": "icon", "icons": ["receipt-refund"], "label": "SAĞLIK İADESİ", "head": ["SAĞLIK", "İADELERİ"], "tags": ["SAĞLIK", "İADE"] },
-    { "w": [16, 19], "template": "icon", "icons": ["file-dollar"], "label": "SİGORTA ALACAĞI", "head": ["SİGORTA", "ALACAKLARI"], "tags": ["SİGORTA", "ALACAK"] },
-    { "w": [20, 23], "template": "icon", "icons": ["pig-money"], "label": "EMEKLİLİK KESİNTİSİ", "head": ["EMEKLİLİK", "KESİNTİLERİ"], "tags": ["BES", "KESİNTİ"] },
-    { "w": [24, 25], "template": "alert", "icons": ["hourglass-low"], "label": "SÜRE DOLUYOR", "head": ["SÜRE", "DOLUYOR"], "dark": true },
-    { "w": [26, 29], "template": "pair", "icons": ["coins", "lock-dollar"], "label": "ZAMANAŞIMI → DEVLET", "head": ["DEVLETE", "GEÇİYOR"], "dark": true },
-    { "w": [30, 32], "template": "cta", "head": ["YORUMLARA", "YAZ"] },
-    { "w": [33, 35], "template": "phone", "icons": ["device-mobile", "zoom-money"], "label": "SORGULAMA", "query": "unutulan paralar", "head": ["UNUTULAN", "PARALARIN"] },
-    { "w": [36, 38], "template": "icon", "icons": ["stopwatch"], "label": "SANİYELER İÇİNDE", "head": ["SANİYELER", "İÇİNDE"], "note": "tek ekrandan..." },
-    { "w": [39, 41], "template": "pair", "icons": ["cash-banknote", "wallet"], "label": "HESABINA", "head": ["HESABINA", "ÇEK"] },
-    { "w": [42, 44], "template": "cta", "head": ["ADIM ADIM", "REHBER"], "note": "adım adım rehber" }
+ "id": "VID_001",
+ "kind": "kisa",
+ "not": "w: [ilk kelime, son kelime]. Şablonlar: icon, pair, trio, alert, counter, stamp, phone, cta. Manşet stili ek alanlar: head [siyah satır, kırmızı satır], note (el yazısı), tags [etiketler], dark (siyah sahne)",
+ "scenes": [
+  {
+   "w": [
+    0,
+    3
+   ],
+   "template": "phone",
+   "icons": [
+    "device-mobile",
+    "coins"
+   ],
+   "label": "E-DEVLET",
+   "query": "adıma kayıtlı ödemeler",
+   "head": [
+    "E-DEVLET'TE",
+    "ADINA PARA"
+   ]
+  },
+  {
+   "w": [
+    4,
+    6
+   ],
+   "template": "icon",
+   "icons": [
+    "eye-off"
+   ],
+   "label": "HABERİN YOK",
+   "head": [
+    "HABERİN",
+    "YOK"
+   ],
+   "note": "haberin bile olmadan..."
+  },
+  {
+   "w": [
+    7,
+    10
+   ],
+   "template": "pair",
+   "icons": [
+    "building-bank",
+    "user"
+   ],
+   "label": "DEVLET → SEN",
+   "head": [
+    "DEVLET",
+    "SANA BORÇLU"
+   ]
+  },
+  {
+   "w": [
+    11,
+    13
+   ],
+   "template": "stamp",
+   "icons": [
+    "cash-banknote"
+   ],
+   "label": "BEKLEYEN PARA",
+   "stamp": "SENİN",
+   "head": [
+    "BEKLEYEN",
+    "PARA"
+   ]
+  },
+  {
+   "w": [
+    14,
+    15
+   ],
+   "template": "icon",
+   "icons": [
+    "receipt-refund"
+   ],
+   "label": "SAĞLIK İADESİ",
+   "head": [
+    "SAĞLIK",
+    "İADELERİ"
+   ],
+   "tags": [
+    "SAĞLIK",
+    "İADE"
+   ]
+  },
+  {
+   "w": [
+    16,
+    19
+   ],
+   "template": "icon",
+   "icons": [
+    "file-dollar"
+   ],
+   "label": "SİGORTA ALACAĞI",
+   "head": [
+    "SİGORTA",
+    "ALACAKLARI"
+   ],
+   "tags": [
+    "SİGORTA",
+    "ALACAK"
+   ]
+  },
+  {
+   "w": [
+    20,
+    23
+   ],
+   "template": "icon",
+   "icons": [
+    "pig-money"
+   ],
+   "label": "EMEKLİLİK KESİNTİSİ",
+   "head": [
+    "EMEKLİLİK",
+    "KESİNTİLERİ"
+   ],
+   "tags": [
+    "BES",
+    "KESİNTİ"
+   ]
+  },
+  {
+   "w": [
+    24,
+    25
+   ],
+   "template": "alert",
+   "icons": [
+    "hourglass-low"
+   ],
+   "label": "SÜRE DOLUYOR",
+   "head": [
+    "SÜRE",
+    "DOLUYOR"
+   ],
+   "dark": true
+  },
+  {
+   "w": [
+    26,
+    29
+   ],
+   "template": "pair",
+   "icons": [
+    "coins",
+    "lock-dollar"
+   ],
+   "label": "ZAMANAŞIMI → DEVLET",
+   "head": [
+    "DEVLETE",
+    "GEÇİYOR"
+   ],
+   "dark": true
+  },
+  {
+   "w": [
+    30,
+    32
+   ],
+   "template": "cta",
+   "head": [
+    "YORUMLARA",
+    "YAZ"
+   ]
+  },
+  {
+   "w": [
+    33,
+    35
+   ],
+   "template": "phone",
+   "icons": [
+    "device-mobile",
+    "zoom-money"
+   ],
+   "label": "SORGULAMA",
+   "query": "unutulan paralar",
+   "head": [
+    "UNUTULAN",
+    "PARALARIN"
+   ]
+  },
+  {
+   "w": [
+    36,
+    38
+   ],
+   "template": "icon",
+   "icons": [
+    "stopwatch"
+   ],
+   "label": "SANİYELER İÇİNDE",
+   "head": [
+    "SANİYELER",
+    "İÇİNDE"
+   ],
+   "note": "tek ekrandan..."
+  },
+  {
+   "w": [
+    39,
+    41
+   ],
+   "template": "pair",
+   "icons": [
+    "cash-banknote",
+    "wallet"
+   ],
+   "label": "HESABINA",
+   "head": [
+    "HESABINA",
+    "ÇEK"
+   ]
+  },
+  {
+   "w": [
+    42,
+    44
+   ],
+   "template": "cta",
+   "head": [
+    "ADIM ADIM",
+    "REHBER"
+   ],
+   "note": "adım adım rehber"
+  }
+ ],
+ "canvas": {
+  "not": "Anlatım stili tuvali. k = kelime indeksi (öğe o kelimede çizilir). Koordinatlar 1080 genişlikli dikey tuvalde. zones: kamera durakları.",
+  "zones": [
+   {
+    "y": 0
+   },
+   {
+    "y": 1200
+   },
+   {
+    "y": 2400
+   },
+   {
+    "y": 3600
+   }
+  ],
+  "items": [
+   {
+    "k": 0,
+    "type": "title",
+    "text": "UNUTULAN PARA",
+    "sub": "e-Devlet'te adına bekliyor olabilir",
+    "x": 90,
+    "y": 70
+   },
+   {
+    "k": 0,
+    "type": "icon",
+    "icon": "device-mobile",
+    "x": 540,
+    "y": 430,
+    "size": 250
+   },
+   {
+    "k": 0,
+    "type": "label",
+    "text": "e-Devlet",
+    "x": 540,
+    "y": 585
+   },
+   {
+    "k": 1,
+    "type": "icon",
+    "icon": "user",
+    "x": 210,
+    "y": 830,
+    "size": 200
+   },
+   {
+    "k": 1,
+    "type": "label",
+    "text": "sen",
+    "x": 210,
+    "y": 990
+   },
+   {
+    "k": 2,
+    "type": "icon",
+    "icon": "coins",
+    "x": 380,
+    "y": 740,
+    "size": 110,
+    "color": "gold"
+   },
+   {
+    "k": 2,
+    "type": "label",
+    "text": "birikmiş",
+    "x": 380,
+    "y": 640
+   },
+   {
+    "k": 4,
+    "type": "icon",
+    "icon": "eye-off",
+    "x": 210,
+    "y": 660,
+    "size": 100,
+    "color": "red"
+   },
+   {
+    "k": 7,
+    "type": "icon",
+    "icon": "building-bank",
+    "x": 870,
+    "y": 830,
+    "size": 210
+   },
+   {
+    "k": 7,
+    "type": "label",
+    "text": "devlet",
+    "x": 870,
+    "y": 990
+   },
+   {
+    "k": 9,
+    "type": "arrow",
+    "from": [
+     760,
+     860
+    ],
+    "to": [
+     330,
+     860
+    ],
+    "color": "gold"
+   },
+   {
+    "k": 9,
+    "type": "label",
+    "text": "ödeme bekliyor",
+    "x": 545,
+    "y": 905
+   },
+   {
+    "k": 12,
+    "type": "number",
+    "text": "₺ ?",
+    "x": 545,
+    "y": 700,
+    "color": "gold"
+   },
+   {
+    "k": 14,
+    "type": "icon",
+    "icon": "receipt-refund",
+    "x": 200,
+    "y": 1380,
+    "size": 200
+   },
+   {
+    "k": 14,
+    "type": "label",
+    "text": "sağlık iadesi",
+    "x": 200,
+    "y": 1540
+   },
+   {
+    "k": 17,
+    "type": "icon",
+    "icon": "file-dollar",
+    "x": 540,
+    "y": 1380,
+    "size": 200
+   },
+   {
+    "k": 17,
+    "type": "label",
+    "text": "sigorta alacağı",
+    "x": 540,
+    "y": 1540
+   },
+   {
+    "k": 22,
+    "type": "icon",
+    "icon": "pig-money",
+    "x": 880,
+    "y": 1380,
+    "size": 200
+   },
+   {
+    "k": 22,
+    "type": "label",
+    "text": "BES kesintisi",
+    "x": 880,
+    "y": 1540
+   },
+   {
+    "k": 23,
+    "type": "arrow",
+    "from": [
+     200,
+     1560
+    ],
+    "to": [
+     480,
+     1840
+    ],
+    "color": "navy"
+   },
+   {
+    "k": 23,
+    "type": "arrow",
+    "from": [
+     540,
+     1560
+    ],
+    "to": [
+     540,
+     1800
+    ],
+    "color": "navy"
+   },
+   {
+    "k": 23,
+    "type": "arrow",
+    "from": [
+     880,
+     1560
+    ],
+    "to": [
+     600,
+     1840
+    ],
+    "color": "navy"
+   },
+   {
+    "k": 23,
+    "type": "icon",
+    "icon": "wallet",
+    "x": 540,
+    "y": 1950,
+    "size": 240,
+    "color": "gold"
+   },
+   {
+    "k": 23,
+    "type": "badge",
+    "text": "unutulan",
+    "x": 540,
+    "y": 2110,
+    "color": "navy"
+   },
+   {
+    "k": 24,
+    "type": "icon",
+    "icon": "hourglass-low",
+    "x": 280,
+    "y": 2640,
+    "size": 240
+   },
+   {
+    "k": 24,
+    "type": "label",
+    "text": "zamanında çekilmezse",
+    "x": 280,
+    "y": 2830
+   },
+   {
+    "k": 26,
+    "type": "icon",
+    "icon": "calendar-time",
+    "x": 800,
+    "y": 2640,
+    "size": 220,
+    "color": "red"
+   },
+   {
+    "k": 26,
+    "type": "label",
+    "text": "zamanaşımı",
+    "x": 800,
+    "y": 2830
+   },
+   {
+    "k": 27,
+    "type": "icon",
+    "icon": "coins",
+    "x": 250,
+    "y": 3090,
+    "size": 180,
+    "color": "gold"
+   },
+   {
+    "k": 28,
+    "type": "icon",
+    "icon": "building-bank",
+    "x": 830,
+    "y": 3090,
+    "size": 220
+   },
+   {
+    "k": 28,
+    "type": "arrow",
+    "from": [
+     360,
+     3090
+    ],
+    "to": [
+     700,
+     3090
+    ],
+    "color": "red"
+   },
+   {
+    "k": 28,
+    "type": "label",
+    "text": "devlete geçer",
+    "x": 530,
+    "y": 3040
+   },
+   {
+    "k": 29,
+    "type": "icon",
+    "icon": "lock-dollar",
+    "x": 940,
+    "y": 2980,
+    "size": 110,
+    "color": "red"
+   },
+   {
+    "k": 30,
+    "type": "comment",
+    "text": "PARA",
+    "x": 540,
+    "y": 3760
+   },
+   {
+    "k": 33,
+    "type": "phone",
+    "text": "unutulan paralar",
+    "x": 540,
+    "y": 4010
+   },
+   {
+    "k": 36,
+    "type": "icon",
+    "icon": "stopwatch",
+    "x": 200,
+    "y": 4330,
+    "size": 190
+   },
+   {
+    "k": 36,
+    "type": "label",
+    "text": "saniyeler içinde",
+    "x": 200,
+    "y": 4490
+   },
+   {
+    "k": 40,
+    "type": "arrow",
+    "from": [
+     310,
+     4330
+    ],
+    "to": [
+     440,
+     4330
+    ],
+    "color": "gold"
+   },
+   {
+    "k": 40,
+    "type": "icon",
+    "icon": "wallet",
+    "x": 540,
+    "y": 4330,
+    "size": 200,
+    "color": "gold"
+   },
+   {
+    "k": 40,
+    "type": "label",
+    "text": "hesabına",
+    "x": 540,
+    "y": 4490
+   },
+   {
+    "k": 42,
+    "type": "arrow",
+    "from": [
+     640,
+     4330
+    ],
+    "to": [
+     770,
+     4330
+    ],
+    "color": "gold"
+   },
+   {
+    "k": 42,
+    "type": "icon",
+    "icon": "mail-opened",
+    "x": 880,
+    "y": 4330,
+    "size": 190
+   },
+   {
+    "k": 42,
+    "type": "label",
+    "text": "rehber",
+    "x": 880,
+    "y": 4490
+   }
   ]
+ }
 }

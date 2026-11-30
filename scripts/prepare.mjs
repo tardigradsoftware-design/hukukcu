@@ -175,7 +175,7 @@ export function prepare(id, kind = "kisa") {
   });
 
   // 8) Sahne planı + ikon verisi
-  const { scenes, icons, source: sceneSource } = buildScenes({ root, id, kind, words, phrases: outPhrases, ctaWord });
+  const { scenes, icons, source: sceneSource, canvas } = buildScenes({ root, id, kind, words, phrases: outPhrases, ctaWord });
 
   const timeline = {
     id,
@@ -188,6 +188,7 @@ export function prepare(id, kind = "kisa") {
     phrases: outPhrases,
     scenes,
     icons,
+    canvas,
     sceneSource,
     ctaWord,
     endScreenId: entry.endScreenId ?? null,

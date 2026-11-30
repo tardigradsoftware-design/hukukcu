@@ -93,9 +93,11 @@ export function buildScenes({ root, id, kind, words, phrases, ctaWord }) {
 
   let scenes;
   let source;
+  let canvas = null;
   if (fs.existsSync(planPath)) {
     source = "plan";
     const plan = JSON.parse(fs.readFileSync(planPath, "utf8"));
+    canvas = plan.canvas ?? null;
     scenes = plan.scenes.map((s) => ({ ...s, first: s.w[0], last: s.w[1] }));
   } else {
     source = "auto";
@@ -136,8 +138,16 @@ export function buildScenes({ root, id, kind, words, phrases, ctaWord }) {
 
   // ikon çizim verisini göm
   const names = new Set(scenes.flatMap((s) => s.icons ?? []));
+  // tuval öğelerinin ikonları + kelime indeksinden zaman
+  if (canvas) {
+    canvas.items.forEach((it) => {
+      if (it.icon) names.add(it.icon);
+      it.t = words[Math.min(it.k, words.length - 1)].start;
+    });
+  }
   names.add("message-circle");
   names.add("mail-opened");
+  names.add("search");
   const icons = {};
   for (const n of names) {
     if (!OUTLINE[n]) {
@@ -149,5 +159,5 @@ export function buildScenes({ root, id, kind, words, phrases, ctaWord }) {
 
   hist.videos[`${id}_${kind}`] = [...names];
   fs.writeFileSync(histPath, JSON.stringify(hist, null, 1));
-  return { scenes, icons, source };
+  return { scenes, icons, source, canvas };
 }

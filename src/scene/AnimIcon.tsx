@@ -66,14 +66,15 @@ export const AnimIcon: React.FC<{
   color?: string;
   accent?: string;
   behavior?: Behavior;
-}> = ({ name, data, t, size, color = "#0E1A2B", accent = "#2F6BFF", behavior }) => {
+  stroke?: number;
+}> = ({ name, data, t, size, color = "#0E1A2B", accent = "#2F6BFF", behavior, stroke = 1.6 }) => {
   const gid = React.useMemo(() => `ai-glow-${uid++}`, []);
   if (!data) return null;
   const b = behavior ?? behaviorOf(name);
   const on = cl((t - 0.55) / 0.3); // çizim bittikten sonra davranış
   const gold = "#F5B300";
   const red = "#E5243B";
-  let stroke = color;
+  let strokeCol = color;
   let tf = "";
   let fillColor = accent;
   let fillOp = 0.16 * eo((t - 0.4) / 0.4);
@@ -118,7 +119,7 @@ export const AnimIcon: React.FC<{
       fillOp = 0.4 * on;
       break;
     case "alarm": {
-      stroke = red;
+      strokeCol = red;
       fillColor = red;
       fillOp = 0.15 * on;
       tf = `translate(${Math.sin(t * 40) * 0.5 * on * Math.max(0, 1 - (t - 0.6))} 0)`;
@@ -194,10 +195,10 @@ export const AnimIcon: React.FC<{
       <g transform={tf}>
         {data.filled && (
           <g opacity={fillOp}>
-            <Nodes nodes={data.filled} t={t} draw={false} color={stroke} width={0} fill={fillColor} />
+            <Nodes nodes={data.filled} t={t} draw={false} color={strokeCol} width={0} fill={fillColor} />
           </g>
         )}
-        <Nodes nodes={data.outline} t={t} draw color={stroke} width={1.6} />
+        <Nodes nodes={data.outline} t={t} draw color={strokeCol} width={stroke} />
       </g>
     </svg>
   );

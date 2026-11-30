@@ -15,8 +15,10 @@
    "zoom-money",
    "stopwatch",
    "wallet",
+   "calendar-time",
+   "mail-opened",
    "message-circle",
-   "mail-opened"
+   "search"
   ]
  }
 }
