@@ -137,6 +137,7 @@ export function buildScenes({ root, id, kind, words, phrases, ctaWord }) {
   // ikon çizim verisini göm
   const names = new Set(scenes.flatMap((s) => s.icons ?? []));
   names.add("message-circle");
+  names.add("mail-opened");
   const icons = {};
   for (const n of names) {
     if (!OUTLINE[n]) {
