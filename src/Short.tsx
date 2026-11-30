@@ -19,6 +19,9 @@ import { Manset } from "./styles/Manset";
 import { Top } from "./styles/Top";
 import { Anlatim } from "./styles/Anlatim";
 import { Sayfa } from "./styles/Sayfa";
+import { KanitPano } from "./styles/KanitPano";
+import { ButceZarf } from "./styles/ButceZarf";
+import { SurecAkis } from "./styles/SurecAkis";
 import type { VideoProps } from "./types";
 
 // Stil seçici: her stil ayrı bir video dili (yerleşim, hareket, ses).
@@ -43,6 +46,9 @@ export const STYLES = {
   top: Top,
   anlatim: Anlatim,
   sayfa: Sayfa,
+  kanit: KanitPano,
+  butce: ButceZarf,
+  surec: SurecAkis,
 } as const;
 
 export const Short: React.FC<VideoProps> = (props) => {
